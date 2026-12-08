@@ -1,15 +1,363 @@
 {
   "meta": {
-    "guncelleme": "2026-12-07T20:47:51.590399+03:00",
-    "toplam_haber": 1576,
+    "guncelleme": "2026-12-08T08:52:58.057330+03:00",
+    "toplam_haber": 1596,
     "toplam_rapor": 892,
     "toplam_makale": 1000,
     "toplam_ulus": 1000,
     "toplam_ekosistem": 1000,
-    "dagitici_calistirma": "2026-12-07T17:50:24.566657+00:00",
-    "aylik_budama": "2026-12-07T17:50:25.051741+00:00"
+    "dagitici_calistirma": "2026-12-08T05:55:27.164549+00:00",
+    "aylik_budama": "2026-12-08T05:55:27.584992+00:00"
   },
   "haberler": [
+    {
+      "id": "ff549f1a405c",
+      "baslik": "Amasra'da HEMA'ya ait maden ocağında patlama: Yaralanan 16 işçi hastaneye kaldırıldı - Sendika.Org",
+      "ozet": "Amasra'da HEMA'ya ait maden ocağında patlama: Yaralanan 16 işçi hastaneye kaldırıldı Sendika.Org",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUUpteUQzQzBMZFlKdnRSa0dmZzBpOVVWZnY1YUxtbmdDdDZybE9DQnhRV3haWGhSaVBSLXRObDBHTTBiRmcyM0JEdUlURy1PWWFDeUlJQVYzUHBwQUhkMTA5ajVmd2VNMUY4R0daVmM2Z1BPUTZDNnhVLUt5YWVhcThET3ZlNTZjdTdMNGpSSTJUOFJXMTk3WTg0aW9GNUUzbzR0dEhaUDJKNDJReXpEa25VXzE1T2hqWmZMbzlB?oc=5",
+      "tarih": "2026-12-08T08:23:32+03:00",
+      "kaynak": "Sendika.org",
+      "kategori": "Yerel / Emek-Çevre",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "haber",
+      "dil": "tr",
+      "eylem": null,
+      "etiketler": [],
+      "haber_kategorisi": "Maden ve Enerji",
+      "tarama_tarihi": "2026-12-08T05:52:58.034332+00:00",
+      "_haber_kat": "Maden ve Enerji"
+    },
+    {
+      "id": "313769d738ee",
+      "baslik": "Hakkari’de maden işçileri hakları için ses yükseltti - hakkariilsesigazetesi.com",
+      "ozet": "Hakkari’de maden işçileri hakları için ses yükseltti hakkariilsesigazetesi.com",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZ1FEUTg4S2FjSXctY2R1MVJTVTVfc200X1B1OXJrTVhUUGdfbmpzMDVIUnUtMWgtbXNZQWs2VDVKa184X0VhSmVPSzNqdDJlYTN0enNIYkJLS3RYblRpME8wZC0xeVJPalkzeEJMS0V6YkhpekNYci04T0tiaHBJTEFMaFlXYlE5aFlGS3pkQ2JGVzQ?oc=5",
+      "tarih": "2026-12-08T08:15:00+03:00",
+      "kaynak": "Google News",
+      "kategori": "Yerel / Doğu",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "haber",
+      "dil": "tr",
+      "eylem": null,
+      "etiketler": [],
+      "haber_kategorisi": "Maden ve Enerji",
+      "tarama_tarihi": "2026-12-08T05:52:58.033179+00:00",
+      "_haber_kat": "Maden ve Enerji"
+    },
+    {
+      "id": "df993b4e401f",
+      "baslik": "Bartın'da maden ocağında patlama! 46 işçi tahliye edildi - A Haber",
+      "ozet": "Bartın'da maden ocağında patlama! 46 işçi tahliye edildi A Haber",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5OZjlHdWNYLWRNZTFKeUE2WHpjdTdtYTZGb1BzVG1lMXJrdXFkZ1Ffd0k2ZjZkcXlmRHJ2MVotZG5TWUlPbmMxSG1jM0M5V2ZwV256aFVJU3VVMHFuZVNzLTVWeFdvSmV3dEQ4MzhTWmhJdVJnZVdwWVNCaGZNUTQ?oc=5",
+      "tarih": "2026-12-08T07:57:12+03:00",
+      "kaynak": "Google News",
+      "kategori": "Yerel / Batı Karadeniz",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "haber",
+      "dil": "tr",
+      "eylem": "Nöbet & Gözaltı",
+      "etiketler": [],
+      "haber_kategorisi": "Maden ve Enerji",
+      "tarama_tarihi": "2026-12-08T05:52:58.027173+00:00",
+      "_haber_kat": "Maden ve Enerji"
+    },
+    {
+      "id": "938e683645a1",
+      "baslik": "Bartın’da maden ocağında patlama: 16 madenci yaralı - Hürriyet",
+      "ozet": "Bartın’da maden ocağında patlama: 16 madenci yaralı Hürriyet",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPaXI2aXVaMWVhQjFObE5SZ0xVZnBOZVlIUmVtUUxFN2VXV2RnR19CdUZld1JnV3VEdG81ZWFYd210akdhb2w2cU15bmxxSFdGd2gwNjZ5dWowOUs4emQzQTJCT1hZeEF3TWowSnNHdnlkalZhQVNnelNFTTN1MWlBb3JPRUVQUkt1c1U5WFJCRzVLYnk0VFowSzVn?oc=5",
+      "tarih": "2026-12-08T07:00:30+03:00",
+      "kaynak": "Google News",
+      "kategori": "Yerel / Batı Karadeniz",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "haber",
+      "dil": "tr",
+      "eylem": null,
+      "etiketler": [],
+      "haber_kategorisi": "Maden ve Enerji",
+      "tarama_tarihi": "2026-12-08T05:52:58.027043+00:00",
+      "_haber_kat": "Maden ve Enerji"
+    },
+    {
+      "id": "04c99dee8c98",
+      "baslik": "Bartın'da maden ocağında patlama! Bir oğlunu maden kazasında kaybeden babanın sözleri yürekleri dağladı - Milliyet",
+      "ozet": "Bartın'da maden ocağında patlama! Bir oğlunu maden kazasında kaybeden babanın sözleri yürekleri dağladı Milliyet",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcF9aOU1zYUNwYjZfRVlBa2pFR3hpaURZc2xMY3JiY0x5WkM1UEhqaGlpaDdIYms0LV9YM3VrR2JaOGZqelVSMkdQMzJ2TkgtMmNoeU5HaUdzWHh4RURmcVpFb3FFUmlIYWJqUEZVeVZ4TDgtNjczeEtFdEtsVmFsOU93dzBGcmZpeElKVVdpbWFJWDgtdEpEME02Sjh0bWhDYXNYNUIzRWoyenRIU2VMYzRiTWZ2STlHajN1dk1aTkg?oc=5",
+      "tarih": "2026-12-08T06:06:00+03:00",
+      "kaynak": "Google News",
+      "kategori": "Yerel / Batı Karadeniz",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "haber",
+      "dil": "tr",
+      "eylem": null,
+      "etiketler": [],
+      "haber_kategorisi": "Maden ve Enerji",
+      "tarama_tarihi": "2026-12-08T05:52:58.026978+00:00",
+      "_haber_kat": "Maden ve Enerji"
+    },
+    {
+      "id": "20abe942b3c6",
+      "baslik": "Bartın'da maden ocağında parlama - Habertürk",
+      "ozet": "Bartın'da maden ocağında parlama Habertürk",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTlRfal9zMGJNUjZqeWFjNWlVWXBjalZQWWFFVlVJNEliR0toeUhnc09PWlFfMkNyRUtxUUZHdDZ3TEpVQVIyWkR3UGZiVDRfNVVmUVlHU3o1N0FkcnVQaEs5Y3llMnZTTjdBb0N6akRWanEzRmJQY3lJLThIcXdqS2lWVWJZY0xfTVc2ZA?oc=5",
+      "tarih": "2026-12-08T03:50:01+03:00",
+      "kaynak": "Google News",
+      "kategori": "Yerel / Batı Karadeniz",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "haber",
+      "dil": "tr",
+      "eylem": null,
+      "etiketler": [],
+      "haber_kategorisi": "Maden ve Enerji",
+      "tarama_tarihi": "2026-12-08T05:52:58.027024+00:00",
+      "_haber_kat": "Maden ve Enerji"
+    },
+    {
+      "id": "739a076b1b74",
+      "baslik": "Bartın’da maden ocağında patlama: 1 işçiye ulaşılmaya çalışılıyor - Yurtsever",
+      "ozet": "Bartın’da maden ocağında patlama: 1 işçiye ulaşılmaya çalışılıyor Yurtsever",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdERNMXozS1BfSzNQdDk2eTV3bmdrSVN0eHJvUHNBRm1oanVGYXBoLS01RF9ZODBVRTZaUWtEam5mNG56YzZKeWlYc0JQc3ZVVGVXMHVna2dnb3gxOHV0RXNWUm5iUk5McU1XN0EwYk0tSTRNWUk0UXZuTmduTjhHaWJFbGR3UE5qV0Y0Uk14c0pWUmdFbWwwMXlvSnp5RzBURVJr0gGoAUFVX3lxTE5NYkdyQ2c4dGZKYTZ3eGNQd2w1UW04NkJPQ1hDSXJEbmZQYkRBVTk4NVpFS1c3dkJXS1lyU2NxWkhHUTIzWVNqSUw0NHdZNGNOUHBYNTVNX0hOYllnS29lUGFvaXZPeVlvWGtYcWxEbDhxTkhvR3RvN1hyaEtNeDdFOHM5SHVrc3BlOWZpeHA5ZU9CZWdHVUVlRUY2VDFSTUVPR3ZpSTNKeg?oc=5",
+      "tarih": "2026-12-08T01:29:55+03:00",
+      "kaynak": "Google News",
+      "kategori": "Yerel / Batı Karadeniz",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "haber",
+      "dil": "tr",
+      "eylem": null,
+      "etiketler": [],
+      "haber_kategorisi": "Maden ve Enerji",
+      "tarama_tarihi": "2026-12-08T05:52:58.027322+00:00",
+      "_haber_kat": "Maden ve Enerji"
+    },
+    {
+      "id": "b025b0d593e5",
+      "baslik": "Bartın’da maden ocağında patlama: 16 yaralı var - Ekonomim",
+      "ozet": "Bartın’da maden ocağında patlama: 16 yaralı var Ekonomim",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZmhEUDBodWRvN0xHUDM3eHV5aFRsSkpiSXhVcjFzRWZaUDlFbktodDVjbmFjUXZjOXQ5bnRvcXlXNzR1U2FEVzFJMklfRmVXVHZKZmkyQzU3Y2pyRDZTeXZadE1kRmFsWGhNQkxTbXlPQlFNOWtTRUo1MU0wajhvQ0RwZkZ5bXhYWmxnU19kOUFlSWNZalVVenFqT0VuTWNndVJWMVB3?oc=5",
+      "tarih": "2026-12-08T00:05:23+03:00",
+      "kaynak": "Google News",
+      "kategori": "Yerel / Batı Karadeniz",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "haber",
+      "dil": "tr",
+      "eylem": null,
+      "etiketler": [],
+      "haber_kategorisi": "Maden ve Enerji",
+      "tarama_tarihi": "2026-12-08T05:52:58.027302+00:00",
+      "_haber_kat": "Maden ve Enerji"
+    },
+    {
+      "id": "ee29e29893f9",
+      "baslik": "Bartın’da maden ocağında patlama: Göçükteki tüm işçiler tahliye edildi, 4’ü ağır 14 işçi yaralı - İlke TV",
+      "ozet": "Bartın’da maden ocağında patlama: Göçükteki tüm işçiler tahliye edildi, 4’ü ağır 14 işçi yaralı İlke TV",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTVljSUR4djhrcmppaWZYY2RMT2Zyb0EwVmVKdm5XaXJ2UXBBdkNSTTV5a2xacnVrVHo1NWFaUzNtZ3BkVTZEbVQwSlg2MVRMbVNEek9YZFpBa2xoSFF1N0k3N0VkWHRuUjlsN2dOSTkxZml2TTVhMUdsSV9HMGJDamF0TG1McVVoVnVvRXFlMklsZw?oc=5",
+      "tarih": "2026-12-08T00:04:12+03:00",
+      "kaynak": "Google News",
+      "kategori": "Yerel / Batı Karadeniz",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "haber",
+      "dil": "tr",
+      "eylem": "Nöbet & Gözaltı",
+      "etiketler": [],
+      "haber_kategorisi": "Maden ve Enerji",
+      "tarama_tarihi": "2026-12-08T05:52:58.027194+00:00",
+      "_haber_kat": "Maden ve Enerji"
+    },
+    {
+      "id": "90c5c4640ed8",
+      "baslik": "Maden kazası sonrası Bayraktar’dan inceleme talimatı! - İzmir Haber - İzmir Son Dakika Haberleri - Ege'de Sonsöz",
+      "ozet": "Maden kazası sonrası Bayraktar’dan inceleme talimatı! - İzmir Haber - İzmir Son Dakika Haberleri Ege'de Sonsöz",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxON3M2clJaYUNrVEs5M0t3cFlkN0lHUHU2TGp2ZUJGSTlkNHE1b29nQnZJVGJfR1AtbkZ1RUlDOXpuemdlS0c2aHJzSnJwVXRUbExVdDZPNjFSUER3aTUwMDdzR2d0cWE4Z0pMWm50UURXOWduNHF2MTEtcE5MeHRWb1hNU0VKZw?oc=5",
+      "tarih": "2026-12-07T23:18:00+03:00",
+      "kaynak": "Ege'de Sonsöz (İzmir)",
+      "kategori": "Yerel / Ege",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "rapor",
+      "dil": "tr",
+      "eylem": null,
+      "etiketler": [
+        "Rapor & Analiz"
+      ],
+      "haber_kategorisi": "Maden ve Enerji",
+      "tarama_tarihi": "2026-12-08T05:52:58.027362+00:00",
+      "_haber_kat": "Maden ve Enerji"
+    },
+    {
+      "id": "ba3b12208820",
+      "baslik": "Bartın'da madende patlama, şirkete tepki: Yatırımının karşılığını arayan patron işçi sağlığını hiçe sayıyor - Bianet",
+      "ozet": "Bartın'da madende patlama, şirkete tepki: Yatırımının karşılığını arayan patron işçi sağlığını hiçe sayıyor Bianet",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVk01TnFqaGtBUTI1azBxeWIwSHlVc0lvelVHTHRZeFJNeFM1OXhRX3N3d3pORGRONGNlcXJpdkg3ZGg2eGJvaU5GUlBwczBteWN1TzF1WFpNYVFmMlJxSzR3MS1mUDBfZjBSOUhYeDlmRDZkYmFnM3FPd01YeDZtTjVQSUd2MXV6LWU5am8td0RBUmFZOHNQZTJyamMwc1FfQzRuaG5zN1M2S3liMzRwUWxpMFFaRFlVNnlLYVZoNkZJaHlTUGF5OXJUTXo4ZVpneE9F?oc=5",
+      "tarih": "2026-12-07T23:12:00+03:00",
+      "kaynak": "Bianet Bölgesel",
+      "kategori": "Yerel / Çevre",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "haber",
+      "dil": "tr",
+      "eylem": null,
+      "etiketler": [
+        "Yaban Hayatı İzleme"
+      ],
+      "haber_kategorisi": "Yaban Hayatı",
+      "tarama_tarihi": "2026-12-08T05:52:58.034423+00:00",
+      "_haber_kat": "Maden ve Enerji"
+    },
+    {
+      "id": "a2e63f4f4d69",
+      "baslik": "Bartın'da özel maden ocağında parlama sonucu göçük meydana geldi - Anadolu Ajansı",
+      "ozet": "Bartın'da özel maden ocağında parlama sonucu göçük meydana geldi Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeTItV1hYdlZ1T1hmR2ZaX3RjT0tBNjg0R2Y1eUtZNHIwQlBhMk94cExtemxGVy1LcmR2Mi1RblRjSkF5ZkllY19YdGx4VEg1ckxoRnFNV3B1aEJPeU91d016dXlIVVlqV2NGUzY0UWd3OE8zRFgtODhzRmg2bGpvNFBMcnI4UkNSc1NfR2oxZnZKN2g2NGJiUFA1TXVNRzR6OG9mR1NB?oc=5",
+      "tarih": "2026-12-07T23:02:27+03:00",
+      "kaynak": "Google News",
+      "kategori": "Yerel / Batı Karadeniz",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "haber",
+      "dil": "tr",
+      "eylem": null,
+      "etiketler": [],
+      "haber_kategorisi": "Maden ve Enerji",
+      "tarama_tarihi": "2026-12-08T05:52:58.026941+00:00",
+      "_haber_kat": "Maden ve Enerji"
+    },
+    {
+      "id": "dcd3fa60fdb0",
+      "baslik": "Bartın'da maden ocağında patlama: 'İki işçinin durumu ciddi' - Diken",
+      "ozet": "Bartın'da maden ocağında patlama: 'İki işçinin durumu ciddi' Diken",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVng1STMyTGRvUTZiQVRtbGRiTUVuWk5HQzdDcGM3clpqRDRKMXhjOU1iZm5RUU9UWXAtZ25BZ19RNVBxcUNsbjk3UDJOdmtTUV9rNm80VGYxSnB1WUtVZmNUR2JiQXlSYzdPdDZUTi1fcUxnajVqcTEzZUVBTjFnMkQweUx4WU5DZVE?oc=5",
+      "tarih": "2026-12-07T22:55:06+03:00",
+      "kaynak": "Diken",
+      "kategori": "Gündem / Çevre",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "haber",
+      "dil": "tr",
+      "eylem": null,
+      "etiketler": [
+        "Ekolojik İhlal"
+      ],
+      "haber_kategorisi": "Maden ve Enerji",
+      "tarama_tarihi": "2026-12-08T05:52:58.021158+00:00",
+      "_haber_kat": "Maden ve Enerji"
+    },
+    {
+      "id": "0e8cefc9ea37",
+      "baslik": "Bartın'da maden ocağında patlama: İşçilerin tamamı tahliye edildi - Euronews",
+      "ozet": "Bartın'da maden ocağında patlama: İşçilerin tamamı tahliye edildi Euronews",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcFlDeUFrT2E0cjJIRmJnVjAyN3o2MFlZQlo3bUt6Y3ltVmhLQzd0Z0tTUmdYa256alFqR1BoTTJ3WTgyM2RXb2Jrb055N0FKdnRBRGMwUk4yUTVFRGk0WVBpZm1fODhJdDJKZHNGY0NpRzFDVUdVTTVaMDhicF81Ymw0Y0NOazlQV3pnMTRTUXhLaWxITTRiSHh1Nks0LUU?oc=5",
+      "tarih": "2026-12-07T22:26:45+03:00",
+      "kaynak": "Google News",
+      "kategori": "Yerel / Batı Karadeniz",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "haber",
+      "dil": "tr",
+      "eylem": "Nöbet & Gözaltı",
+      "etiketler": [],
+      "haber_kategorisi": "Maden ve Enerji",
+      "tarama_tarihi": "2026-12-08T05:52:58.027082+00:00",
+      "_haber_kat": "Maden ve Enerji"
+    },
+    {
+      "id": "4e34c095d95d",
+      "baslik": "Bartın’da maden ocağında patlama: 16 işçi yaralandı - Medyascope",
+      "ozet": "Bartın’da maden ocağında patlama: 16 işçi yaralandı Medyascope",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNR1lmUFVKSVZVaTE1bVU0WkdSVWlIbml6akp5RGxWZ0ZnVEM4XzRRaTF6TTM2THpFOEtRM3gxTlZ0LWFQT3B3RXh6Q1FaSmNzMmZyLXhzbGVfdHJhUVFGaTA2ajkxb3djTVgzYzJFeFhkNDZndnJ2RlFyOE5qUGI3OFdfSVVheC1BNGtR?oc=5",
+      "tarih": "2026-12-07T22:17:00+03:00",
+      "kaynak": "Google News",
+      "kategori": "Yerel / Batı Karadeniz",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "haber",
+      "dil": "tr",
+      "eylem": null,
+      "etiketler": [],
+      "haber_kategorisi": "Maden ve Enerji",
+      "tarama_tarihi": "2026-12-08T05:52:58.027246+00:00",
+      "_haber_kat": "Maden ve Enerji"
+    },
+    {
+      "id": "6b71ee46b9e4",
+      "baslik": "Bartın'daki maden ocağının sahibi Kayserili iş insanı çıktı! Hattat Madencilik gündemde - kayserihaber.com",
+      "ozet": "Bartın'daki maden ocağının sahibi Kayserili iş insanı çıktı! Hattat Madencilik gündemde kayserihaber.com",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTk1SeGEwdWRuUnBVNTZGcTBReEdEVFpHQjhucjRScWJqbHpwUnFkZ0tPVFY5M201ZU1JdmpzZVRLVjBQSnZ1aElGNDZxOVJFR0JkVDBkM1VlbWNnRlFad2g2emtVQ2ttUGxLZmFmbW1jbXN4OGNaWGw4LWlfRldxeEtfdEtDcDYwUzJqUnJvZHdpRlYtZlU2NkdhRmlXWUxfYnpqVDJsRzc?oc=5",
+      "tarih": "2026-12-07T22:07:00+03:00",
+      "kaynak": "Google News",
+      "kategori": "Yerel / İç Anadolu",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "haber",
+      "dil": "tr",
+      "eylem": null,
+      "etiketler": [],
+      "haber_kategorisi": "Maden ve Enerji",
+      "tarama_tarihi": "2026-12-08T05:52:58.035878+00:00",
+      "_haber_kat": "Maden ve Enerji"
+    },
+    {
+      "id": "ae62e72ef894",
+      "baslik": "Bartın'da maden faciasının eşiğinden dönüldü! Vali Çalgan son durumu açıkladı - kayserihaber.com",
+      "ozet": "Bartın'da maden faciasının eşiğinden dönüldü! Vali Çalgan son durumu açıkladı kayserihaber.com",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOR1ZtMFhhRjRWUlJrdnc0SWtDQ3NzLVYtb0E4SzRCVndaU2JFaXdjZHM0TnBPWi15YlNBQXcyZm5Jc2hUMWlaTkdPdGRNemRZWkpORF94aDk1QXlLeDY5VVBsa3lWZkxIZDJ5eEdhTEp6cV94MHVuU0JFd3UzaFNVY2dqNzdzX0xoaUJKVw?oc=5",
+      "tarih": "2026-12-07T21:38:00+03:00",
+      "kaynak": "Google News",
+      "kategori": "Yerel / İç Anadolu",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "haber",
+      "dil": "tr",
+      "eylem": null,
+      "etiketler": [],
+      "haber_kategorisi": "Maden ve Enerji",
+      "tarama_tarihi": "2026-12-08T05:52:58.035859+00:00",
+      "_haber_kat": "Maden ve Enerji"
+    },
+    {
+      "id": "9784144cbf33",
+      "baslik": "Amasra'da özel bir maden ocağında patlama meydana geldi 14 madenci yaralı - DW.com",
+      "ozet": "Amasra'da özel bir maden ocağında patlama meydana geldi 14 madenci yaralı DW.com",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZTNHc3NZcHZuaHFOVEtqNUxyQVozSENoLUZwVVdtLVNfM08wYURBSWpRVDFiTWxHSVd1ZEZjNGJIelcxYVBQajRianFTbnVmS1Q4NzFNMDZ6bGJoX19sanFZX09KVGhiWEoxSUN4ODdGdmhwOUprV1l4N3ItZWJYS3o5SW5YOHptZ01lTEpvRzFVMWNBQThCbXBrQlJfVGhzbUp2LXBHVkdGd3p1bDJmQUdWNE3SAbQBQVVfeXFMUHdqNW9xR1luWXNxUW9vY2VTTmlQRG96b0owR3JRbVFtMU9IcTF3eGM5UFRYdjFKNnBEWkx2WFdld3RzR3UzcGhsdzBITnI2Mk9ya0x1NXQ0RlVhd1hsY0U4TTc5UkkzSkdITTI1RHczWEJRVnl0R3ZmN3BZTW9WS3llVElhMktWUGdaY1dnNzY2eDM4T3dDaWZ6RUxPQ0RRQjFVQjZ0RkN5RkZEaDJKOHNwVlY1?oc=5",
+      "tarih": "2026-12-07T21:05:22+03:00",
+      "kaynak": "Google News",
+      "kategori": "Yerel / Maden Kazası",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "haber",
+      "dil": "tr",
+      "eylem": null,
+      "etiketler": [],
+      "haber_kategorisi": "Maden ve Enerji",
+      "tarama_tarihi": "2026-12-08T05:52:58.034975+00:00",
+      "_haber_kat": "Maden ve Enerji"
+    },
+    {
+      "id": "051cc339437f",
+      "baslik": "Bartın'daki maden ocağında patlama: 16 işçi yaralandı - Independent Türkçe",
+      "ozet": "Bartın'daki maden ocağında patlama: 16 işçi yaralandı Independent Türkçe",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBvQkI5RmdvYjZuZEZkakZNZ2dWUlZzZ3BxTmVSTWRrd1hPOTViMVc0TFRhVEpkTGp3ZGs4U0JUeWR1ZHhaaXUzQkxwbGE?oc=5",
+      "tarih": "2026-12-07T21:01:56+03:00",
+      "kaynak": "Google News",
+      "kategori": "Yerel / Batı Karadeniz",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "haber",
+      "dil": "tr",
+      "eylem": null,
+      "etiketler": [],
+      "haber_kategorisi": "Maden ve Enerji",
+      "tarama_tarihi": "2026-12-08T05:52:58.027156+00:00",
+      "_haber_kat": "Maden ve Enerji"
+    },
+    {
+      "id": "57d44ca0ca18",
+      "baslik": "Bartın'da maden ocağında göçük: 14 işçi yaralı, bir madenciye ulaşılmaya çalışılıyor - Artı Gerçek",
+      "ozet": "Bartın'da maden ocağında göçük: 14 işçi yaralı, bir madenciye ulaşılmaya çalışılıyor Artı Gerçek",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNU1hoeHRxWFc3N1diWDkyNHNnb3JVcTlDTjlPSE1URVFTLTgyaG9aMzNrU1ZEOG1tVVZQckFBTW1qcm4wWThaMGJaUjVmYmFqS3hPVUFaRHV5Q0RSVDhKNTh3dzNFWHBmSGxLazJaQXB1OTBET1o2bTA1UldEY1Y5WGJfZUJ6b0x4ZjVzeEhXNXRlQldQS2p4a1lOd0hVVldMX2xCcjhSc1dXVkVQSi1ob1k2b2NyS0Jm?oc=5",
+      "tarih": "2026-12-07T20:59:37+03:00",
+      "kaynak": "Artı Gerçek",
+      "kategori": "Gündem / Ekoloji",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "haber",
+      "dil": "tr",
+      "eylem": null,
+      "etiketler": [
+        "Ekolojik İhlal"
+      ],
+      "haber_kategorisi": "Maden ve Enerji",
+      "tarama_tarihi": "2026-12-08T05:52:58.022657+00:00",
+      "_haber_kat": "Maden ve Enerji"
+    },
     {
       "id": "1b3077fc869a",
       "baslik": "Bartın'da özel maden ocağında patlama meydana geldi - Anadolu Ajansı",
@@ -134,6 +482,25 @@
       "_haber_kat": "Maden ve Enerji"
     },
     {
+      "id": "dac9930116b5",
+      "baslik": "Bartın Amasra’da Maden Ocağında Patlama! Çok Sayıda İşçi Madende Mahsur Kaldı - cinarmedya67.com",
+      "ozet": "Bartın Amasra’da Maden Ocağında Patlama! Çok Sayıda İşçi Madende Mahsur Kaldı cinarmedya67.com",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUEhrWV9mempPeHNiZkQyVXliVkMwYldxN3l1ajZKWWtjaTNLbFBnN0dlWGwzTXdFcl96b1dfX0dTSkFiQzRwZTNfQmtaWmJhRGNIRU43M3E0YWdobmwwMHA2c1FFUW11Qy1sSGU4eU82WHU4YW54cTVzQmVqSlZoSFpvWlBYTmdWUlNyU056bk5HSFV1SjdneEVUb214ZHV4dnNEYld6V2diOUd3RUJxWk1hXzZndjjSAbwBQVVfeXFMUFY5N2xPNmFId3lzMWxxajNpdV90THJucTB4ei1IeUpXakV5MnhJMlY5UF94THJKRVVHdDRsQ2NuNWNaeXFYa08yTFhOb0dXR0VyTTVIeFRjZU0zMngzZTBRQTgtemRKek9fNXY3WVdUMHp2YlgwWW5laEtSTVgtT2ppOU9JRzlTZ1cyVUQ0RnlELS1TaWJ4NHVBMUp0c2tRaFdCX2dkTllkMWxueS0yTTNCM3B2c2tzS25ZVnU?oc=5",
+      "tarih": "2026-12-07T20:17:19+03:00",
+      "kaynak": "Google News",
+      "kategori": "Yerel / Zonguldak",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "haber",
+      "dil": "tr",
+      "eylem": null,
+      "etiketler": [
+        "Yaban Hayatı İzleme"
+      ],
+      "haber_kategorisi": "Yaban Hayatı",
+      "tarama_tarihi": "2026-12-08T05:52:58.026635+00:00",
+      "_haber_kat": "Maden ve Enerji"
+    },
+    {
       "id": "e156d9c394a6",
       "baslik": "Bartın’da maden ocağında patlama: İçeride kalan işçiler var - Yurtsever",
       "ozet": "Bartın’da maden ocağında patlama: İçeride kalan işçiler var Yurtsever",
@@ -182,6 +549,40 @@
       "etiketler": [],
       "haber_kategorisi": "Maden ve Enerji",
       "tarama_tarihi": "2026-12-07T17:47:51.544419+00:00",
+      "_haber_kat": "Maden ve Enerji"
+    },
+    {
+      "id": "ef55817767c0",
+      "baslik": "Bartın'da maden ocağında patlama. Güvenli bölgedeki 46 işçi tahliye edildi - NTV Haber",
+      "ozet": "Bartın'da maden ocağında patlama. Güvenli bölgedeki 46 işçi tahliye edildi NTV Haber",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE40bU9heXQ0ZDk4TmJoNllZRWh0ZWJJOGx3UlFHWXV0QzlSaDZTaXU1LUtrMVNSWG5NaDFQbnI2TEdDOTVDVW5ORGUwZUp1am9FT0RSeGo5aXRfMWFrWlQtSWQtQVoyRmVmYUxNYjVXVXpCWXdkZnRLatIBfkFVX3lxTE5aV01YZTlnOFlxOGd4WUFlOVZfSEF0dTBVQXpuQjR2UWF0SGxGQmcweXhQUHYwWVhnejVuVEcyTUV5QjRuS2QwdTU3SDhpREtnN1hyOTBMRFgxUzJwQ00tU01yUVdlLVFDZWtFOXNhNFRBeVotNWZNUW9OWmtKQQ?oc=5",
+      "tarih": "2026-12-07T20:00:47+03:00",
+      "kaynak": "Google News",
+      "kategori": "Yerel / Batı Karadeniz",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "haber",
+      "dil": "tr",
+      "eylem": "Nöbet & Gözaltı",
+      "etiketler": [],
+      "haber_kategorisi": "Maden ve Enerji",
+      "tarama_tarihi": "2026-12-08T05:52:58.027063+00:00",
+      "_haber_kat": "Maden ve Enerji"
+    },
+    {
+      "id": "797f7f8ebd34",
+      "baslik": "SON DAKİKA HABERİ: Bartın'da maden ocağında patlama! 14 yaralı madenci hastaneye kaldırıldı - CNN Türk",
+      "ozet": "SON DAKİKA HABERİ: Bartın'da maden ocağında patlama! 14 yaralı madenci hastaneye kaldırıldı CNN Türk",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMjAxOTI3YkRnZ2dQUzBVcWRHVVRIVURiU1lrdlVaOWtyNEZ0ekdjNDJxZ3JTdlFPLU5aaVRfelF6Z205MjFvaDFCYmNKZ1dEd1NnVjZCVGxJcnRSbzcyc1lvQ0tQSXhEclllaXJ5TXMxWkJLUGNxNVNxUmp0ODAzd1M3ejhnTDQ3dnAwWjJhLUh4dzQwbDk0dXhTU0RUTGRNZTF3NFlIZC1IVmhScVE?oc=5",
+      "tarih": "2026-12-07T20:00:00+03:00",
+      "kaynak": "Google News",
+      "kategori": "Yerel / Batı Karadeniz",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "haber",
+      "dil": "tr",
+      "eylem": null,
+      "etiketler": [],
+      "haber_kategorisi": "Maden ve Enerji",
+      "tarama_tarihi": "2026-12-08T05:52:58.027121+00:00",
       "_haber_kat": "Maden ve Enerji"
     },
     {
@@ -253,6 +654,23 @@
       "_haber_kat": "İklim ve Afet"
     },
     {
+      "id": "672efddffc87",
+      "baslik": "Son dakika... Bartın'da maden ocağında patlama! - Hürriyet",
+      "ozet": "Son dakika... Bartın'da maden ocağında patlama! Hürriyet",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVUVJZ3dtWFZ5dzdMUWZESFZtRFpkcUVxY0hFd0drbklvOVVqb2syX2Y5MFN0eU4tY056SnBaay11REJtVS1LWm5IN3FhM3ZSTFMza2VTMkVLUFlGcU9CR1RqSGVWWkV3SWJZX2pwMVZ2dC1HNXU3YnFHOVRUcWxsTTIwS0haNGM2LXNuX3hsVjQ?oc=5",
+      "tarih": "2026-12-07T19:57:20+03:00",
+      "kaynak": "Google News",
+      "kategori": "Yerel / Batı Karadeniz",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "haber",
+      "dil": "tr",
+      "eylem": null,
+      "etiketler": [],
+      "haber_kategorisi": "Maden ve Enerji",
+      "tarama_tarihi": "2026-12-08T05:52:58.027228+00:00",
+      "_haber_kat": "Maden ve Enerji"
+    },
+    {
       "id": "1be789d8d077",
       "baslik": "Son dakika... Bartın'da maden ocağında patlama! 14 madenci yaralandı - Hürriyet",
       "ozet": "Son dakika... Bartın'da maden ocağında patlama! 14 madenci yaralandı Hürriyet",
@@ -267,6 +685,23 @@
       "etiketler": [],
       "haber_kategorisi": "Maden ve Enerji",
       "tarama_tarihi": "2026-12-07T17:47:51.543782+00:00",
+      "_haber_kat": "Maden ve Enerji"
+    },
+    {
+      "id": "550bff2977b9",
+      "baslik": "Bartın’da maden ocağında patlama: Yer altında mahsur kalan 46 madenci tahliye edildi - Gazete Oksijen",
+      "ozet": "Bartın’da maden ocağında patlama: Yer altında mahsur kalan 46 madenci tahliye edildi Gazete Oksijen",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNG9kaHNQZUFyb09VSVk3clNnTlkxZFZSTDNuWTZjd2U5Y3lTSUZuWEZ0Y2NoWDIxSjBFMG41VllvVFNCOG4wdDEzV0FMUFR0VEVrTExhbWkyNmI5X0Rwdnd5WDhvSjZnTkRhRXdvWVB0aHRXel9uLWVKcERjMndXb3B1aGtHODU2QWp4RVhacXkzcHRYV295bWlkLXNDT0dBZ0Z4QUJuOWJaUVFyTks3X284SWJZVHI1MVJqc1FmeGU?oc=5",
+      "tarih": "2026-12-07T19:57:00+03:00",
+      "kaynak": "Google News",
+      "kategori": "Yerel / Batı Karadeniz",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "haber",
+      "dil": "tr",
+      "eylem": "Nöbet & Gözaltı",
+      "etiketler": [],
+      "haber_kategorisi": "Maden ve Enerji",
+      "tarama_tarihi": "2026-12-08T05:52:58.027267+00:00",
       "_haber_kat": "Maden ve Enerji"
     },
     {
@@ -410,6 +845,26 @@
       "_haber_kat": "Maden ve Enerji"
     },
     {
+      "id": "a83fbb3ce3cf",
+      "baslik": "Bartın’da maden ocağında patlama: Yeraltında mahsur kalan 46 madenci tahliye edildi, 1 işçinin durumu ağır; inceleme başlatıldı - T24",
+      "ozet": "Bartın’da maden ocağında patlama: Yeraltında mahsur kalan 46 madenci tahliye edildi, 1 işçinin durumu ağır; inceleme başlatıldı T24",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPd2pMR3NWT09CdjJwTWJZY2cyd3A4OE81cWh2X2VmQ2VnSXBnZElmS09WaV9FTFdLSGg2LTNqSUNheWM0cXNwN0Q2TGI1enZ5T1NrcGFfbkduNUFNNnJvRkxDV3Z3dmE5Tzh5dXRybG9QejZId19RNHl3NVk2WHZZQzF5YkphU3VMeEhfblA3QQ?oc=5",
+      "tarih": "2026-12-07T19:45:00+03:00",
+      "kaynak": "T24",
+      "kategori": "Gündem / Çevre",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "rapor",
+      "dil": "tr",
+      "eylem": "Nöbet & Gözaltı",
+      "etiketler": [
+        "Ekolojik İhlal",
+        "Rapor & Analiz"
+      ],
+      "haber_kategorisi": "Maden ve Enerji",
+      "tarama_tarihi": "2026-12-08T05:52:58.021835+00:00",
+      "_haber_kat": "Maden ve Enerji"
+    },
+    {
       "id": "b48836263e97",
       "baslik": "Bartın’da maden ocağında patlama: İçeride işçiler var - T24",
       "ozet": "Bartın’da maden ocağında patlama: İçeride işçiler var T24",
@@ -426,6 +881,23 @@
       ],
       "haber_kategorisi": "Maden ve Enerji",
       "tarama_tarihi": "2026-12-07T17:47:51.535618+00:00",
+      "_haber_kat": "Maden ve Enerji"
+    },
+    {
+      "id": "c08967e99669",
+      "baslik": "Son Dakika... Bartın'da maden ocağında patlama! Mahsur kalan 46 madenci tahliye edildi - Cumhuriyet",
+      "ozet": "Son Dakika... Bartın'da maden ocağında patlama! Mahsur kalan 46 madenci tahliye edildi Cumhuriyet",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRTB2MmRRaFJDUW0zeVZsMVJtQlZORlVXZnlJQkh2V3BsVkU2M3NZSVRQcEtsQVFocl9zT1ZmZXQxZXBmUXp1Yjd2bExrQnFLUzBZNWdFTGJDajVKZ3JqN0JWYVZFWnRrUEVHQTlPUnE5ZmFFOHBlRzhlQlBxV21XWC1XRzBldnRtMzNnWWpzV0hnZE9UdFpiVEpWenVUSWtkYTI3bVh6WnRLdjdoSXlIVzFtYUg4QQ?oc=5",
+      "tarih": "2026-12-07T19:43:00+03:00",
+      "kaynak": "Google News",
+      "kategori": "Yerel / Batı Karadeniz",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "haber",
+      "dil": "tr",
+      "eylem": "Nöbet & Gözaltı",
+      "etiketler": [],
+      "haber_kategorisi": "Maden ve Enerji",
+      "tarama_tarihi": "2026-12-08T05:52:58.027000+00:00",
       "_haber_kat": "Maden ve Enerji"
     },
     {
@@ -499,6 +971,23 @@
       "_haber_kat": "Maden ve Enerji"
     },
     {
+      "id": "e02410e72f16",
+      "baslik": "Erzurum’da Yoğun Kar ve Tipi: Çevre İllerle Ulaşım Aksıyor, Kazalar Yolu Kapattı - Bayburt Haber",
+      "ozet": "Erzurum’da Yoğun Kar ve Tipi: Çevre İllerle Ulaşım Aksıyor, Kazalar Yolu Kapattı Bayburt Haber",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUlU1Z3FrQmRGR1FaZ3VWcGdBbXF3V0pUVnlQdkhVTTFjb0pLM3VGMWFla3h6MXBMaW9rY1ZjcV9FNFN6QmR3SlFiTkV0ZGc2bFlDR3NDT1d1X2lHVENtOC1ndFVxMFZ4aXRHbFRUMkZ3YXV3bzVhelMyZzVKYmlYWS1GbUZBbWJ0Xzc2aUhEek9XTGJ4MW5lX0ZrRGpUbjZHYlg5M0czT2hzR3FxMWVTZg?oc=5",
+      "tarih": "2026-12-07T18:46:36+03:00",
+      "kaynak": "Google News",
+      "kategori": "Yerel / Kuzeydoğu",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "haber",
+      "dil": "tr",
+      "eylem": null,
+      "etiketler": [],
+      "haber_kategorisi": "",
+      "tarama_tarihi": "2026-12-08T05:52:58.032802+00:00",
+      "_haber_kat": "Kategorisiz"
+    },
+    {
       "id": "a171dddfa024",
       "baslik": "Çeşme'de kamulaştırma ve imar mesaisi! - Ege'de Sonsöz",
       "ozet": "Çeşme'de kamulaştırma ve imar mesaisi! Ege'de Sonsöz",
@@ -531,6 +1020,23 @@
       "haber_kategorisi": "Su ve Kıyı",
       "tarama_tarihi": "2026-12-07T17:47:51.543220+00:00",
       "_haber_kat": "Kategorisiz"
+    },
+    {
+      "id": "8028bf91bf2a",
+      "baslik": "GÜNAY’DAN MADEN-İŞ SENDİKASI YATAĞAN TEMSİLCİLİĞİ’NE ZİYARET - Demeç Gazetesi",
+      "ozet": "GÜNAY’DAN MADEN-İŞ SENDİKASI YATAĞAN TEMSİLCİLİĞİ’NE ZİYARET Demeç Gazetesi",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQY3B2amNUdTlrWFFlUDB6SklHUVd4ZjZnWm82enhRbjRLSTZvclpwc3MwVWY3aWF0MjlTZ3pIRXBsNThvSHVmTmlqVVE3d3psaGNQVG01VF96Tkw0aXZfNTlpTGc0SUo1X2VMTDk0em5Tc1FLaTRIRkJ3Tk10cWItMWktX0Rwa2hralJsZDFtMG1QVmxHeW9ZVVBGOA?oc=5",
+      "tarih": "2026-12-07T16:53:52+03:00",
+      "kaynak": "Google News",
+      "kategori": "Yerel / Muğla",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "haber",
+      "dil": "tr",
+      "eylem": null,
+      "etiketler": [],
+      "haber_kategorisi": "Maden ve Enerji",
+      "tarama_tarihi": "2026-12-08T05:52:58.029694+00:00",
+      "_haber_kat": "Maden ve Enerji"
     },
     {
       "id": "e72844e9c9ea",
@@ -567,6 +1073,40 @@
       "_haber_kat": "Kategorisiz"
     },
     {
+      "id": "9ca6904f95f6",
+      "baslik": "Ağrı’dan Trabzon’a Uzanan Bordo Mavi Kardeşlik - Günebakış Gazetesi Trabzon",
+      "ozet": "Ağrı’dan Trabzon’a Uzanan Bordo Mavi Kardeşlik Günebakış Gazetesi Trabzon",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTTJKZDdrM1NYa2w1MGRhSl9Id29fYzNMRUZPd043aUwxaGJiV2drcjc1bm15aGxCVHVpRFpSWWg0bmRjOEtQVWk5SEFvdERTQk9HQkp0aF9GYWZYUEhPQThYN3VJUjJPYVlBcU5Ub3J2TFhRdVV2Ml9KMHFfdDZKdG5GYW5YeVQ4V1HSAY8BQVVfeXFMTnl2QW5YNVBJQU8tc0NKUVhWeFhBeENQM0swWURCeHQwcTlvcmNxZWJvNllKMF9kRE1UeHZhTXVNMC10TEtRZFd4d3RpTHlXOUJOeEUtYTViNUxBb0c4V0VwOC0wcnhNOGZTZWNWbVkyallpYldGTk0xSW5XRmFKSnBxYWpJUjJidFRJek5wQW8?oc=5",
+      "tarih": "2026-12-07T16:28:00+03:00",
+      "kaynak": "Günebakış (Trabzon)",
+      "kategori": "Yerel / Karadeniz",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "haber",
+      "dil": "tr",
+      "eylem": null,
+      "etiketler": [],
+      "haber_kategorisi": "Su ve Kıyı",
+      "tarama_tarihi": "2026-12-08T05:52:58.026833+00:00",
+      "_haber_kat": "Kategorisiz"
+    },
+    {
+      "id": "e42614ed77ca",
+      "baslik": "AK Partili vekilden Maden'e ne yaptınız? Sorusuna yıl yıl yanıt - Elazığ Mavi Haber",
+      "ozet": "AK Partili vekilden Maden'e ne yaptınız? Sorusuna yıl yıl yanıt Elazığ Mavi Haber",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTW55aGowalRsRWtoaTZYa3MyNHZtWVNVdnJRZmJvM3VlMzQ4UEI3cFRqcHpfcE1FOGxJVThmeUlZTHBvX3d6N2hGVGpxN1luZm5FZ0Y2Qks2LVpVV1FQNy1WTzNyalRFdldzWUs1UHgwVkRxNm9oMmF3TDNwZW1vdjVTdTRLWXpNZWlFSWlPYVZTOXNXWE9ldXkxSHlHVGNRUGt30gGoAUFVX3lxTE5TXzNUZzM3MVc5SDhpRlRrbGpSaXN0bDRjNVYwMGx0UlBtdFlsTlVwYWJnSnFmQlBqVHhwU3dXZzBOdkh0VzF6aUlycVlGMEVhcGQzNDMzX09UUDRXMHRFLVRTRU5tYmtETzFKeGp6Z0Vkbmh0Unk4Nkw0YVgzckZialgxaTg0dHBkZnpBcUJONy0tYndFT0M3STZkN1ZMQmFQakZFR0tITw?oc=5",
+      "tarih": "2026-12-07T16:27:19+03:00",
+      "kaynak": "Google News",
+      "kategori": "Yerel / Doğu Anadolu",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "haber",
+      "dil": "tr",
+      "eylem": null,
+      "etiketler": [],
+      "haber_kategorisi": "Maden ve Enerji",
+      "tarama_tarihi": "2026-12-08T05:52:58.033599+00:00",
+      "_haber_kat": "Maden ve Enerji"
+    },
+    {
       "id": "5a2f450b1e3c",
       "baslik": "Elazığ’ın Maden ilçesinde afet konutları teslim edildi - Sabah",
       "ozet": "Elazığ’ın Maden ilçesinde afet konutları teslim edildi Sabah",
@@ -601,6 +1141,26 @@
       "_haber_kat": "Kategorisiz"
     },
     {
+      "id": "bb411443f100",
+      "baslik": "TARIM MÜDÜRLÜĞÜNDEN ENGELLİ PERSONELE ANLAMLI BULUŞMA Edirne İl Tarım ve Orman Müdürlüğünde, 3 Aralık Dünya Engelliler Günü dolayısıyla engelli personele yönelik program düzenlendi. İl Tarım ve Orman Müdürü İslam Köse ve il müdür y - Instagram",
+      "ozet": "TARIM MÜDÜRLÜĞÜNDEN ENGELLİ PERSONELE ANLAMLI BULUŞMA Edirne İl Tarım ve Orman Müdürlüğünde, 3 Aralık Dünya Engelliler Günü dolayısıyla engelli personele yönelik program düzenlendi. İl Tarım ve Orman Müdürü İslam Köse ve il müdür y Instagram",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0wZWN2N1BNcFVMYjg3WEJxNGh5cWJyelZNQXc3UEsyMkNvaXVSRUk4alYtaklUa0dXYzBhTlZ1Zkg2RTBFV1JCVlRMSEZVV2lXZXc?oc=5",
+      "tarih": "2026-12-07T15:00:13+03:00",
+      "kaynak": "Google News",
+      "kategori": "Yerel / Trakya",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "haber",
+      "dil": "tr",
+      "eylem": null,
+      "etiketler": [
+        "Yaban Hayatı İzleme",
+        "Çiftçi & Köylü Sorunları"
+      ],
+      "haber_kategorisi": "Yaban Hayatı",
+      "tarama_tarihi": "2026-12-08T05:52:58.031202+00:00",
+      "_haber_kat": "Orman ve Doğa"
+    },
+    {
       "id": "22b31509807c",
       "baslik": "IPCC’nin 2027 Bütçesi Onaylandı Ancak Yeni Rapor Takvimi Konusu Hâlâ Masada",
       "ozet": "Hükümetler, BM iklim bilimi panelinin faaliyetlerini sürdürmesini sağladı ancak yeni raporların 2028’deki ikinci küresel durum değerlendirmesinden önce yayımlanıp yayımlanmayacağı hala belirsiz. BM Hükümetlerarası İklim Değişikliği Paneli (IPCC), önerilen 2027 bütçesini onaylayarak, yedinci iklim de",
@@ -620,6 +1180,42 @@
       "haber_kategorisi": "İklim ve Afet",
       "tarama_tarihi": "2026-12-07T17:47:51.539564+00:00",
       "_haber_kat": "İklim ve Afet"
+    },
+    {
+      "id": "7073d24e8382",
+      "baslik": "Çorum’da karla kaplanan ormanlar mest etti - Karabük Postası",
+      "ozet": "Çorum’da karla kaplanan ormanlar mest etti Karabük Postası",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9XWXdmSXJ2MjZ0UDMwS0wxejVaNl9HTHVPME5UWkRGMjJ5MURtNEpfZW9jbDNOSEVoaHZad0hHU3VRYXBnX2Y4OGdlX2J4YklrTG15YVhTc1E3VXotaXJVa2ZweTlJSWpzbmF0ZUhsdmZtdGpIbGt1RA?oc=5",
+      "tarih": "2026-12-07T13:58:05+03:00",
+      "kaynak": "Google News",
+      "kategori": "Yerel / İç Anadolu",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "haber",
+      "dil": "tr",
+      "eylem": null,
+      "etiketler": [],
+      "haber_kategorisi": "Orman ve Doğa",
+      "tarama_tarihi": "2026-12-08T05:52:58.035681+00:00",
+      "_haber_kat": "Orman ve Doğa"
+    },
+    {
+      "id": "5418f6d216f5",
+      "baslik": "Avarız Köyü Muhtarı Ender Sar ve Gençlik Konseyi Başkanı Bilal Sar, Edirne İl Tarım ve Orman Müdürü İslam Köse’yi ziyaret etti. Ziyarette, Tarım ve Orman Bakanlığının hayvancılık destekleri, küçükbaş hayvancılığa yönelik teşvikler, genç üreticilere sunulan de - Instagram",
+      "ozet": "Avarız Köyü Muhtarı Ender Sar ve Gençlik Konseyi Başkanı Bilal Sar, Edirne İl Tarım ve Orman Müdürü İslam Köse’yi ziyaret etti. Ziyarette, Tarım ve Orman Bakanlığının hayvancılık destekleri, küçükbaş hayvancılığa yönelik teşvikler, genç üreticilere sunulan de Instagram",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB1NmFud29vbXQ5eUd1MzRNalVKZ0pkSjBRcDJrY09ORGVRZnpXdUJZaU50WEpJSWNza1dHVDFRS05DUEozTzBKdUs3OXlteTBOdkE?oc=5",
+      "tarih": "2026-12-07T13:44:52+03:00",
+      "kaynak": "Google News",
+      "kategori": "Yerel / Trakya",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "haber",
+      "dil": "tr",
+      "eylem": null,
+      "etiketler": [
+        "Çiftçi & Köylü Sorunları"
+      ],
+      "haber_kategorisi": "Orman ve Doğa",
+      "tarama_tarihi": "2026-12-08T05:52:58.031233+00:00",
+      "_haber_kat": "Orman ve Doğa"
     },
     {
       "id": "a1d2c67db03f",
@@ -670,6 +1266,42 @@
       "etiketler": [],
       "haber_kategorisi": "",
       "tarama_tarihi": "2026-12-07T17:47:51.555648+00:00",
+      "_haber_kat": "Kategorisiz"
+    },
+    {
+      "id": "d695da2050cc",
+      "baslik": "Tarım ve Orman Bakanlığı 24 uzman yardımcısı alacak - Hatay Asi Gazetesi",
+      "ozet": "Tarım ve Orman Bakanlığı 24 uzman yardımcısı alacak Hatay Asi Gazetesi",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPc0lqRENucTZIaXN1OXQ4dGpqRVRhaFlSV0Z4dUw0aWtfdFMzcFQ1MFZ0VVRNaW56VlBSaXM4VFlNbGh5Wl8wVC1YajNITU5RX0QtNW5BcDh1blBTVktmdS1DSmRKNngxZFR3SjhFY0tvWXc4NDFWMFlrelZQYjVTQ0p6SkNtQQ?oc=5",
+      "tarih": "2026-12-07T10:03:31+03:00",
+      "kaynak": "Google News",
+      "kategori": "Yerel / Hatay",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "haber",
+      "dil": "tr",
+      "eylem": null,
+      "etiketler": [
+        "Çiftçi & Köylü Sorunları"
+      ],
+      "haber_kategorisi": "Orman ve Doğa",
+      "tarama_tarihi": "2026-12-08T05:52:58.028881+00:00",
+      "_haber_kat": "Orman ve Doğa"
+    },
+    {
+      "id": "90359b4b8a0c",
+      "baslik": "Tuz Gölü'nün tuzlu toprağında hiçbir şey yetişmez sanılıyordu: Konya'da 300 bin domates fidesiyle yılda 5 bin ton ürün alıyorlar - KARAR",
+      "ozet": "Tuz Gölü'nün tuzlu toprağında hiçbir şey yetişmez sanılıyordu: Konya'da 300 bin domates fidesiyle yılda 5 bin ton ürün alıyorlar KARAR",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVEhPdGttTXFiY2Z5VkJTV1ZZeGdXN2pldkgxWV9BenE3elJhcXdyOEY2MnNodVUxWi1XcTRCZGlCQUQtMWZWTFF1Wk1UbjFiQ21kMHJHeXFqU0dzbjhvYmY0U3RwYkYwQkZnckQxUkRWZW52bGJaOW5GQ0dDXzVMNnV2NTdRd01oeHUtS0ZraWxYMWJJUmtQcjQzejV4RDJrZUdWTVgtNlRibmFzQzZnZS05Sk4?oc=5",
+      "tarih": "2026-12-07T00:45:15+03:00",
+      "kaynak": "Google News",
+      "kategori": "Yerel / İç Anadolu",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "haber",
+      "dil": "tr",
+      "eylem": "Hukuk & Dava",
+      "etiketler": [],
+      "haber_kategorisi": "Hukuki Süreçler",
+      "tarama_tarihi": "2026-12-08T05:52:58.031776+00:00",
       "_haber_kat": "Kategorisiz"
     },
     {
@@ -1881,6 +2513,23 @@
       "etiketler": [],
       "haber_kategorisi": "Maden ve Enerji",
       "tarama_tarihi": "2026-12-06T23:43:39.053586+00:00",
+      "_haber_kat": "Maden ve Enerji"
+    },
+    {
+      "id": "1877c9384693",
+      "baslik": "UNESCO Ulusal Zonguldak Kömür Jeoparkı, öğrencileri madencilik kültürüyle buluşturdu - Habertürk",
+      "ozet": "UNESCO Ulusal Zonguldak Kömür Jeoparkı, öğrencileri madencilik kültürüyle buluşturdu Habertürk",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQVFZHLU04Wko1cmI3UldEUnhZZUlMUTBiUElVVkZReW94R01OUVhjLTFBaHVNb3U0dDdPRTZGcFNHcXdBcUFnZ01jbHFrcDV0T05DbWgxRThoUDZkajZkRkVVTmYyRHVRMjZ0aVVHMjc3aHhRcGlJWjhFbEx0dDJ5NUh2U281YTYxWVFBMG9fTW9COXRMcDgzajF4cks1ZFJFQzllcXFWMXRBajhnTG1WNmlQLXlSNldVUXBfbFhrOU1ucTg2dHhXbFIta2lOWDl2dHlJa2lNNjlEUzkxYVIwQUhXS0s?oc=5",
+      "tarih": "2026-12-04T16:57:00+03:00",
+      "kaynak": "Google News",
+      "kategori": "Yerel / Zonguldak",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "haber",
+      "dil": "tr",
+      "eylem": null,
+      "etiketler": [],
+      "haber_kategorisi": "Maden ve Enerji",
+      "tarama_tarihi": "2026-12-08T05:52:58.026513+00:00",
       "_haber_kat": "Maden ve Enerji"
     },
     {
@@ -7391,6 +8040,23 @@
       "_haber_kat": "Kategorisiz"
     },
     {
+      "id": "4af76ba8445e",
+      "baslik": "İstanbul ve Hatay dahil 11 ilde bazı alanlar orman sınırı dışına çıkarıldı - Besni Ekspres",
+      "ozet": "İstanbul ve Hatay dahil 11 ilde bazı alanlar orman sınırı dışına çıkarıldı Besni Ekspres",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPc2dzdUdyaHdyc1dxekFlaEYyc1hWMXBZS0FRa3Uxd2ZYS3FPRUk1eTlhMGJDdHBJVTJNNnFRWWJNcVBDTVdFYndKX19iYXhzM19ndkszWEVyUEdsLS1wOWpSOVI2ZHJ6MktRWDZ1aFliQzVEVTNNT3AtRG9nMy00dzIweE9wb3NucDRtV3pKWFlxWE83MWlURTBYQTZsODEwRnp5WmdZbnhqWXfSAbMBQVVfeXFMT1VtSE1ickxJV1AxNGdnSEFQUXY3alVHckQ0X1pOallXemxHWlJ1ektVMU5GeG85djVPNXlnUWRTaWFrWThieExuWEkxZG9HRGtWQW5ibEhkYTloOGN5dGxWNEJ5SHNCcDR5U0hxZURhS2poQ0hEekxQV3ppek9hR29Kcy1sajZfdmJxeGNCX1ZvYU5jRDdvdUJmcklXekZtZzE5M25tamRpZU93QlR3TTVrNUk?oc=5",
+      "tarih": "2026-11-28T12:18:25+03:00",
+      "kaynak": "Google News",
+      "kategori": "Yerel / Hatay",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "haber",
+      "dil": "tr",
+      "eylem": null,
+      "etiketler": [],
+      "haber_kategorisi": "Maden ve Enerji",
+      "tarama_tarihi": "2026-12-08T05:52:58.028920+00:00",
+      "_haber_kat": "Maden ve Enerji"
+    },
+    {
       "id": "1ca2be3155a8",
       "baslik": "Yatağan’da 40 Metre Yükseklikte Ekmeğini Ağaç Tepelerinde Arıyorlar - Muğla Gazetesi",
       "ozet": "Yatağan’da 40 Metre Yükseklikte Ekmeğini Ağaç Tepelerinde Arıyorlar Muğla Gazetesi",
@@ -7423,6 +8089,23 @@
       "haber_kategorisi": "Hukuki Süreçler",
       "tarama_tarihi": "2026-12-02T09:41:12.177886+00:00",
       "_haber_kat": "Maden ve Enerji"
+    },
+    {
+      "id": "4c0ae06194f2",
+      "baslik": "Uydu görüntüleri tespit etti: Tuz Gölü’nde yer altı suyu çekildikçe zemin çöküyor! - KARAR",
+      "ozet": "Uydu görüntüleri tespit etti: Tuz Gölü’nde yer altı suyu çekildikçe zemin çöküyor! KARAR",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTE1GbVlWcmdBaWRlXzRqczdnc2hTX19sVVpCcEVPNlR5ZlE5QVJFZ0tnNkpEYXg5X0FBVFFSNWRHM1ZuNFBPYmo1TlVlMmVydjBuNW5jTzhFSDhaX2Z5VUcxckRWWXhOYzVjdmdSdnVKeF9jdEFqV29iY1MtMG1rMDVlWUJkVmZ0MXNYMUhlNTZfVDRVdXZGTEE0YV9jNEdCV0pKTWNGWEx5Z2JxNEFFMDlNRDVVU24y?oc=5",
+      "tarih": "2026-11-27T21:20:16+03:00",
+      "kaynak": "Google News",
+      "kategori": "Yerel / İç Anadolu",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "haber",
+      "dil": "tr",
+      "eylem": "Hukuk & Dava",
+      "etiketler": [],
+      "haber_kategorisi": "Hukuki Süreçler",
+      "tarama_tarihi": "2026-12-08T05:52:58.031886+00:00",
+      "_haber_kat": "Kategorisiz"
     },
     {
       "id": "ca2f13388ba6",
@@ -7887,6 +8570,27 @@
       "_haber_kat": "Su ve Kıyı"
     },
     {
+      "id": "1f99f61b5846",
+      "baslik": "Prabowo’dan Malezya ve Singapur’a orman yangını özrü - Canlı Gaste",
+      "ozet": "Prabowo’dan Malezya ve Singapur’a orman yangını özrü Canlı Gaste",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaF90T2VFenBBeUpOeGR2cDd1VFlUdGsyOHFWLVJ2dTZXVGNnUF9pSWhQTTlSOHNfSTFKVFRlNVZobmV0VGt1a0FMbnhOSUFuUHg0MHQyNjI3QVdlNEJuVy14My1RS3k5VE02bElRTi1ia2lxLU5WSDMyRV9IbGUtTjdUcC1qWE0wVkhVZFZjN08?oc=5",
+      "tarih": "2026-11-16T11:00:00+03:00",
+      "kaynak": "Google News",
+      "kategori": "Orman / Maden",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "haber",
+      "dil": "tr",
+      "eylem": null,
+      "etiketler": [
+        "Orman Alanı",
+        "Maden Ocağı",
+        "Bitki Örtüsü & Habitatlar"
+      ],
+      "haber_kategorisi": "Maden ve Enerji",
+      "tarama_tarihi": "2026-12-08T05:52:58.022196+00:00",
+      "_haber_kat": "İklim ve Afet"
+    },
+    {
       "id": "442edafb05a7",
       "baslik": "YAŞANABİLİR ÇEVRE İÇİN SUSURLUK BELEDİYESİ ÇALIŞIYOR - Balıkesir Birlik Gazetesi",
       "ozet": "YAŞANABİLİR ÇEVRE İÇİN SUSURLUK BELEDİYESİ ÇALIŞIYOR Balıkesir Birlik Gazetesi",
@@ -8076,6 +8780,23 @@
       "haber_kategorisi": "Orman ve Doğa",
       "tarama_tarihi": "2026-12-04T09:22:19.582544+00:00",
       "_haber_kat": "Orman ve Doğa"
+    },
+    {
+      "id": "37ac99008adf",
+      "baslik": "Bursa'da çifte tehlike! Sıcaklık yükseldi kirlilik sürüyor - Haber Global",
+      "ozet": "Bursa'da çifte tehlike! Sıcaklık yükseldi kirlilik sürüyor Haber Global",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZnJXdE8yLUN4OFAwVkM1YTc4TWRRM0cyQUV0TEdLODVyS2Y4b1FUbWJUN3BCYVg0aDZ3ODJyeU5jWkdYc0I1czlNT0VDcnd2RWJZSnBuUk9XOWluLXUyT3h6M0ZHc19zWkVDZnBTOFZtNWEtWnV0d3BMXzRVN0hicWZOUmtSXzlqeDEwRDRjZFllX3IyaU5feVpMM3k?oc=5",
+      "tarih": "2026-11-10T11:00:00+03:00",
+      "kaynak": "Google News",
+      "kategori": "Yerel / Marmara",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "haber",
+      "dil": "tr",
+      "eylem": null,
+      "etiketler": [],
+      "haber_kategorisi": "",
+      "tarama_tarihi": "2026-12-08T05:52:58.030753+00:00",
+      "_haber_kat": "Maden ve Enerji"
     },
     {
       "id": "781674b819e7",
@@ -9831,6 +10552,27 @@
       "haber_kategorisi": "Maden ve Enerji",
       "tarama_tarihi": "2026-11-01T21:27:37.224515+00:00",
       "_haber_kat": "Maden ve Enerji"
+    },
+    {
+      "id": "75c45908b4ca",
+      "baslik": "Antalya'da orman yangını çıkardıkları öne sürülen 6 şüpheli yakalandı - Habertürk",
+      "ozet": "Antalya'da orman yangını çıkardıkları öne sürülen 6 şüpheli yakalandı Habertürk",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQ3R6Ql9EZ1IxT3dSTm91MDRabVYySHMyeXVubERUdU41VF9BdFc3cFR4UUFObjcwbWlOR3U1U0M0TlRhdlEtMlNSUWNpQk1jdG5kdkp1NGxFUWRJQk12eDdOcVh4aTN0TGVMQ0ZUUUZkNFUwSGZxdml6dFF6TnY5cjRTdDNicTlmX2IxM2xfU1MzNl9paDZHQkYydjlDaEN6QTVlY21fTEliY0dqSXVJ?oc=5",
+      "tarih": "2026-10-11T10:00:00+03:00",
+      "kaynak": "Google News",
+      "kategori": "Orman / Maden",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "haber",
+      "dil": "tr",
+      "eylem": null,
+      "etiketler": [
+        "Orman Alanı",
+        "Maden Ocağı",
+        "Bitki Örtüsü & Habitatlar"
+      ],
+      "haber_kategorisi": "Maden ve Enerji",
+      "tarama_tarihi": "2026-12-08T05:52:58.022508+00:00",
+      "_haber_kat": "İklim ve Afet"
     },
     {
       "id": "598b4cc14f15",
@@ -13715,6 +14457,27 @@
       "_haber_kat": "İklim ve Afet"
     },
     {
+      "id": "5f4da68feac3",
+      "baslik": "OGM: 4 orman yangını kontrol altına alındı - Yeni Şafak",
+      "ozet": "OGM: 4 orman yangını kontrol altına alındı Yeni Şafak",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPT0VIUkoycV9aMnM1bEkzM0YyYktMUk5kd1hYRnFUTjJjcHRUdmFnODlJLVNIQUhLS21kRnZ1TTc1Y3V4MUJqOFkwOFlnM3R3d1IwWlZYSHUzQUlkWHJzWlVrVmJ1ZVlRUzBadVRSVHM2a0pQS25HNk1GeGx6X2ROVzBrRTNnUmhjbmc?oc=5",
+      "tarih": "2026-09-08T10:00:00+03:00",
+      "kaynak": "Google News",
+      "kategori": "Orman / Maden",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "haber",
+      "dil": "tr",
+      "eylem": null,
+      "etiketler": [
+        "Orman Alanı",
+        "Maden Ocağı",
+        "Bitki Örtüsü & Habitatlar"
+      ],
+      "haber_kategorisi": "Maden ve Enerji",
+      "tarama_tarihi": "2026-12-08T05:52:58.022287+00:00",
+      "_haber_kat": "İklim ve Afet"
+    },
+    {
       "id": "28c249e0a69f",
       "baslik": "Adana ve Antalya'daki orman yangınlarına müdahale ediliyor - Anadolu Ajansı",
       "ozet": "Adana ve Antalya'daki orman yangınlarına müdahale ediliyor Anadolu Ajansı",
@@ -13806,6 +14569,26 @@
       "haber_kategorisi": "Orman ve Doğa",
       "tarama_tarihi": "2026-12-02T09:41:12.181167+00:00",
       "_haber_kat": "Orman ve Doğa"
+    },
+    {
+      "id": "2411c40b8006",
+      "baslik": "Serik'te Büyük Yangın: Kısmen Kontrol Altında, 1 Orman Personeli Hastaneye Kaldırıldı - Akdeniz Gerçek",
+      "ozet": "Serik'te Büyük Yangın: Kısmen Kontrol Altında, 1 Orman Personeli Hastaneye Kaldırıldı Akdeniz Gerçek",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPb2ZZWktib0R0Tmg2NzhMUzQ2OTUybUlTRl96T3JtN3pINzJibVVwX1ozaDN3Qzh6TXAxNHkxRWRVMnBIV1FhRnA2dzE4SndENll2eTVzU2ZFN0tBMlJpTm45cFk4bHh1YUhqbUdlbUhsTFdLNWRIUnhVeFZqQ0RqRF9nWFRjOGtpSi1fN2FDcnR1b0JfWTFBTXhDRWRjOEY1MXR2cGs1OEtfNFAyOVJXeTI3cmlIOHNIRDJWYzBR?oc=5",
+      "tarih": "2026-09-07T10:00:00+03:00",
+      "kaynak": "Google News",
+      "kategori": "Orman / Maden",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "haber",
+      "dil": "tr",
+      "eylem": null,
+      "etiketler": [
+        "Orman Alanı",
+        "Maden Ocağı"
+      ],
+      "haber_kategorisi": "Maden ve Enerji",
+      "tarama_tarihi": "2026-12-08T05:52:58.022307+00:00",
+      "_haber_kat": "İklim ve Afet"
     },
     {
       "id": "86d4e8414ae9",
@@ -16804,6 +17587,26 @@
       "_haber_kat": "Kategorisiz"
     },
     {
+      "id": "268d88d20955",
+      "baslik": "\" EMEKÇİNİN KÖŞESİ \" Doğan ÖZDEMİR - Haberkolektif",
+      "ozet": "\" EMEKÇİNİN KÖŞESİ \" Doğan ÖZDEMİR Haberkolektif",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5NTTRLLW53UWJ1ZDRxYTIxWnBFNjU5d3E3WkhKWExpbTZ6cXhHdUlOQWNTRXhPS3N0SGo0aHpDMXp1VkcxamVYT1ZsaFNvRWg1VGk1TWd3?oc=5",
+      "tarih": "2025-10-07T17:42:44+03:00",
+      "kaynak": "Haber Kolektif",
+      "kategori": "Çevre / Gündem",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "kose",
+      "dil": "tr",
+      "eylem": null,
+      "etiketler": [
+        "Ekolojik İhlal",
+        "Köşe & Yorum"
+      ],
+      "haber_kategorisi": "",
+      "tarama_tarihi": "2026-12-08T05:52:58.035336+00:00",
+      "_haber_kat": "Maden ve Enerji"
+    },
+    {
       "id": "d11147affebb",
       "baslik": "Van Gölü çevresindeki maden faaliyetleri ekolojik tehdidi artırıyor - Bianet",
       "ozet": "Van Gölü çevresindeki maden faaliyetleri ekolojik tehdidi artırıyor Bianet",
@@ -16973,6 +17776,27 @@
       ],
       "haber_kategorisi": "Maden ve Enerji",
       "tarama_tarihi": "2026-12-04T09:22:19.564932+00:00",
+      "_haber_kat": "İklim ve Afet"
+    },
+    {
+      "id": "62e1cac5f253",
+      "baslik": "Karabük'te orman yangını! - Cumhuriyet",
+      "ozet": "Karabük'te orman yangını! Cumhuriyet",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE05cGQ5VTY1M1J2VjFzbmwwSFhtaWdzd1l4TDNQWk9mVXREcV9EVWQ2RF9nNW1lY214Ql94ZGl4bTRZRWNsUnJFMEp5WGZMd1FsRnNKQmZqTHVnSUpna2FueS1EQ05YbHRFZjJOY1UzMTdtVE9wd3FZMm53?oc=5",
+      "tarih": "2025-08-05T10:00:00+03:00",
+      "kaynak": "Google News",
+      "kategori": "Orman / Maden",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "haber",
+      "dil": "tr",
+      "eylem": null,
+      "etiketler": [
+        "Orman Alanı",
+        "Maden Ocağı",
+        "Bitki Örtüsü & Habitatlar"
+      ],
+      "haber_kategorisi": "Maden ve Enerji",
+      "tarama_tarihi": "2026-12-08T05:52:58.022442+00:00",
       "_haber_kat": "İklim ve Afet"
     },
     {
@@ -17800,6 +18624,25 @@
       "_haber_kat": "Maden ve Enerji"
     },
     {
+      "id": "dfaf7047c7e3",
+      "baslik": "CHP'li vekiller: Artvin'de çevre mücadelesi veren Dursun Ali Koyuncu tahliye edilsin! - T24",
+      "ozet": "CHP'li vekiller: Artvin'de çevre mücadelesi veren Dursun Ali Koyuncu tahliye edilsin! T24",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQM2JDWU0xUFg4NlNNcUVwQWFkZEN6WE4xZ0VYbkZFNFk2c2gzTFBEcHN1R2FTSHk3dmxSR2I0c0lvSUVRS3BfZmVFOWJ6ejBSd2xuVUZMQzlGdFRxanUyVFZlOXVoNFZPYk40Q3NrazEyYVBHeGdzQm1ualhaZ0dJMTJJZHN0REtWeFJiaVpvMDMtOXZMWEZKNHRERDRieDRERDlLR0pEZGJFSXlFNWtRYmlsSFRkUFU?oc=5",
+      "tarih": "2024-11-29T11:00:00+03:00",
+      "kaynak": "T24",
+      "kategori": "Gündem / Çevre",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "haber",
+      "dil": "tr",
+      "eylem": "Nöbet & Gözaltı",
+      "etiketler": [
+        "Ekolojik İhlal"
+      ],
+      "haber_kategorisi": "",
+      "tarama_tarihi": "2026-12-08T05:52:58.022177+00:00",
+      "_haber_kat": "Su ve Kıyı"
+    },
+    {
       "id": "8ad258652505",
       "baslik": "VAN ÇEVRE YOLU OTOYOL KONFORUNDA OLACAK - T.C. Ulaştırma ve Altyapı Bakanlığı",
       "ozet": "VAN ÇEVRE YOLU OTOYOL KONFORUNDA OLACAK T.C. Ulaştırma ve Altyapı Bakanlığı",
@@ -17926,6 +18769,27 @@
       "haber_kategorisi": "Maden ve Enerji",
       "tarama_tarihi": "2026-12-02T09:41:12.174504+00:00",
       "_haber_kat": "Maden ve Enerji"
+    },
+    {
+      "id": "194d4ad3d13e",
+      "baslik": "Ankara'daki orman yangını Bolu'ya sıçradı - DW.com",
+      "ozet": "Ankara'daki orman yangını Bolu'ya sıçradı DW.com",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZXk4WmoxQVdLd3lsZ3hXOUtJWWhsRUpuSkdsMUdQLVpDZ2RIQXpMMUlLNzgxa1dmVngydUJid1N0ZnV2U0VmSjcyNXVGVVF6MENsUGZZbVUwSTdSdG5DNENVZHo0MmtyTzBjOEhiZWp2TzkwYWVlN3g3a1BValdPX2Z0REw5MVZpTEcySDRoX2ltUDIwOTVtWWl2X1BIQdIBngFBVV95cUxNdDNSYVhVeGVCRkRyQmhpa1dZMWQ3RDRCcENCTDZvaGtxUkdhQjd5RUVnRnNoQmcwc2Ytcjkzdmxla285czhEYlpXZHNJbnp4dUZsMGFCZ2J4a1VxN3pLMUlybzRoQkFxcXdwVExHSVhBNXZyMGxqRDExV0M1U1BrV1lTN0VMQXU2TV8ybHltVk5EM1E3Rmlnb3dnNldoUQ?oc=5",
+      "tarih": "2024-08-21T10:00:00+03:00",
+      "kaynak": "Google News",
+      "kategori": "Orman / Maden",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "haber",
+      "dil": "tr",
+      "eylem": null,
+      "etiketler": [
+        "Orman Alanı",
+        "Maden Ocağı",
+        "Bitki Örtüsü & Habitatlar"
+      ],
+      "haber_kategorisi": "Maden ve Enerji",
+      "tarama_tarihi": "2026-12-08T05:52:58.022467+00:00",
+      "_haber_kat": "İklim ve Afet"
     },
     {
       "id": "50ad55c8c0be",
@@ -19222,6 +20086,23 @@
       "_haber_kat": "Maden ve Enerji"
     },
     {
+      "id": "6c46c3d00794",
+      "baslik": "BOTAŞ, Batman-Dörtyol Ham Petrol Boru Hattı'ndaki sızıntıya müdahale etti Yazar Foreks - Investing.com Türkiye",
+      "ozet": "BOTAŞ, Batman-Dörtyol Ham Petrol Boru Hattı'ndaki sızıntıya müdahale etti Yazar Foreks Investing.com Türkiye",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTHhSU3pnUTFnVHpjVXYwWmM5cUZuZVFrZk9vSnlxT1ZTU1Y5YjdqbmRzUXduZWY0blJQeGhfNXU4cENOVW1PRFVFM0hKY3dodmx1SWU4dVJqSmR0ZVhXUHdjaVhuc1l2Ykx5ZzFFcTZxcUV4LUNGZmJWRDRSU2ZpUlM0NlNnUzFzNUFRcjVRZmhvV1llUncxcGF6anU4ZEQ1bGo4TjFaZDBtLXJjcmpuMnhFVUhOVGlXeURYVw?oc=5",
+      "tarih": "2023-03-23T10:00:00+03:00",
+      "kaynak": "Google News",
+      "kategori": "Yerel / Güneydoğu",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "haber",
+      "dil": "tr",
+      "eylem": null,
+      "etiketler": [],
+      "haber_kategorisi": "",
+      "tarama_tarihi": "2026-12-08T05:52:58.034063+00:00",
+      "_haber_kat": "Maden ve Enerji"
+    },
+    {
       "id": "b20b89e2e198",
       "baslik": "Batman-Dörtyol Petrol Boru Hattı'ndaki akış, sızıntı nedeniyle durduruldu - TV5 Haber",
       "ozet": "Batman-Dörtyol Petrol Boru Hattı'ndaki akış, sızıntı nedeniyle durduruldu TV5 Haber",
@@ -19954,6 +20835,26 @@
       "haber_kategorisi": "Maden ve Enerji",
       "tarama_tarihi": "2026-12-02T09:41:12.175588+00:00",
       "_haber_kat": "Maden ve Enerji"
+    },
+    {
+      "id": "41c8c8c3031c",
+      "baslik": "Maden atık barajları: Bir bomba ile yaşamak! - Evrensel",
+      "ozet": "Maden atık barajları: Bir bomba ile yaşamak! Evrensel",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMGhvbzlhVkFkbXF6ZHZWTFprd2pyZklZNlBjVGlwdVAzLXNQU0x2dmljSGpvSnBhbTNlaHp2UjlRTGhELVZQRkw5WjlKT2lpclA3SUFfUVc0OHgwT0toZkx6aGREODItb3lkVjhOcDNxSkpWb3JESmctb3lSSmdhRHFPNEk?oc=5",
+      "tarih": "2021-11-28T11:00:00+03:00",
+      "kaynak": "Google News",
+      "kategori": "Maden Riski / Atık",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "haber",
+      "dil": "tr",
+      "eylem": null,
+      "etiketler": [
+        "Maden Ocağı",
+        "Atık & Kirlilik"
+      ],
+      "haber_kategorisi": "Maden ve Enerji",
+      "tarama_tarihi": "2026-12-08T05:52:58.024297+00:00",
+      "_haber_kat": "İklim ve Afet"
     },
     {
       "id": "98f251009934",
@@ -39115,6 +40016,42 @@
   ],
   "makaleler": [
     {
+      "id": "0b431760a648",
+      "baslik": "Murat Ağırel yazdı : Fatih Belediyesi raporundan çıkan skandallar - 2 - Cumhuriyet",
+      "ozet": "Murat Ağırel yazdı : Fatih Belediyesi raporundan çıkan skandallar - 2 Cumhuriyet",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPR2hidnFkQW9SS29LQ2NSZFh0UWFBTEhJVkUzM0stN2xpcUJ6QzZwWkxjZmJKTW5PZjhNUTRqQ2JIOW1hbzEwMk9mWDJSZ1ZBakNPU1A5cGJNYmpiYnFFTHI3RlJPSm1ZQkphb2Z1NlRZdlJQTWU1cWExRnFCMmp2Y0FiQk8xNGh5eW1BWHNuVkJqX1lBanRDTHY0T2JwR3k5cjZJWHlVZ0ROUQ?oc=5",
+      "tarih": "2026-12-08T04:00:00+03:00",
+      "kaynak": "Murat Ağırel (Cumhuriyet)",
+      "kategori": "Köşe Yazısı",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "kose",
+      "dil": "tr",
+      "eylem": null,
+      "etiketler": [
+        "Köşe & Yorum"
+      ],
+      "haber_kategorisi": "",
+      "tarama_tarihi": "2026-12-08T05:52:58.040910+00:00"
+    },
+    {
+      "id": "56fe209f60f9",
+      "baslik": "'Fıtrat'çı patron Hattat'ın maden ocağı HEMA'nın sicili kabarık- Evrensel - Evrensel",
+      "ozet": "'Fıtrat'çı patron Hattat'ın maden ocağı HEMA'nın sicili kabarık- Evrensel Evrensel",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQSkRkNVQ0UzBzWDdVYWJWV01vUjh5LXlmZ29JdHF2ZTdIeVl1Si1PeDA3Q3B3QS04MjBHZllGTHE5QXpsamVjenJRS3F4VE9YcGstcVNOLXcxZDViLXdkVmJ4ZEJLYVlwdWpwcDFpSmVzTGoweDBfLVBjTEJuWjZaSGxscVNuMERpVVRaeEttTXhCWGlPeFc5Z2lwRXJFaVRWTmJNWEtIWlpsMGxxUHJ1UU55TDFJTnBnQ21OSzBMSzFVS3RxclpZMF9wTFN0Um1Eems0VV9XbGtFV1ZpdHNudjdVczRUMWlncF95OHpfLU5EeTc4a2V5bA?oc=5",
+      "tarih": "2026-12-07T21:11:00+03:00",
+      "kaynak": "Özer Akdemir (Evrensel)",
+      "kategori": "Bireysel Yazı",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "kose",
+      "dil": "tr",
+      "eylem": null,
+      "etiketler": [
+        "Köşe & Yorum"
+      ],
+      "haber_kategorisi": "İklim ve Afet",
+      "tarama_tarihi": "2026-12-08T05:52:58.040759+00:00"
+    },
+    {
       "id": "c5fda48459e9",
       "baslik": "Üretimden Sofraya Türkiye’nin Plastik Kirliliği Kitaplaştı",
       "ozet": "Türkiye bir yandan yaklaşık 10 milyon tonluk plastik mamul üretimiyle Avrupa’nın en büyük üreticilerinden biri. Öte yandan başka ülkelerden önemli miktarda plastik atık kabul eden bir ülke. Türkiye’deki plastik sorununu farklı boyutlarıyla ele alan ve plastik üretim sistemini tartışan, Prof. Dr. Sed",
@@ -40611,6 +41548,24 @@
       ],
       "haber_kategorisi": "Yaban Hayatı",
       "tarama_tarihi": "2026-12-02T09:41:12.193758+00:00"
+    },
+    {
+      "id": "8d9bbcd8d722",
+      "baslik": "ÇEVRE HAKKININ BİR UNSURU OLARAK SAĞLIKLI BİR İKLİM HAKKI - Anayasa Hukuku Dergisi - DergiPark",
+      "ozet": "ÇEVRE HAKKININ BİR UNSURU OLARAK SAĞLIKLI BİR İKLİM HAKKI - Anayasa Hukuku Dergisi DergiPark",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE16ODdKQzVnakE2RHlCSmo4MWpSVEpFZkNKbTJFb1JTRC1Hd2NUYTFpcTh2dk5WeHVjOTRkUTZOaDdNaWNfVGM5MDhJQjN2UTI0ZUNzUHRzQzRHVkxtRVY0MzRn?oc=5",
+      "tarih": "2026-11-25T11:00:00+03:00",
+      "kaynak": "DergiPark",
+      "kategori": "Akademik Makale",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "kose",
+      "dil": "tr",
+      "eylem": "Hukuk & Dava",
+      "etiketler": [
+        "Köşe & Yorum"
+      ],
+      "haber_kategorisi": "Hukuki Süreçler",
+      "tarama_tarihi": "2026-12-08T05:52:58.042068+00:00"
     },
     {
       "id": "da136eebdb9b",
@@ -57297,63 +58252,118 @@
       ],
       "haber_kategorisi": "",
       "tarama_tarihi": "2026-07-23T08:29:41.871177+00:00"
-    },
-    {
-      "id": "004056f80a44",
-      "baslik": "Türkbükü’nde Deniz Dibi Temizliği Gerçekleştirildi - Bodrum Sokak TV",
-      "ozet": "Türkbükü’nde Deniz Dibi Temizliği Gerçekleştirildi Bodrum Sokak TV",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZ2VOZlBPdkN5eWEzVnd6LXJfbVAwQ0xIMjNSd0VPZ3pYT2V4Q04ydmVDZWZuTUJmbktsdWZtZnNRbXliQllZWEpaUGlFS3hRLW0zMG5sTV9VU1gxd2JDSi1QeUN5a0M3clB0bjZSMW5GWkVHZjJIVHItVnlBU1dVTVZwaU9kWERNc2c?oc=5",
-      "tarih": "2026-07-23T09:22:57+03:00",
-      "kaynak": "Fatih Bozoğlu (Sokak TV)",
-      "kategori": "Köşe Yazısı",
-      "kaynak_turu": "rss",
-      "icerik_tipi": "kose",
-      "dil": "tr",
-      "eylem": null,
-      "etiketler": [
-        "Köşe & Yorum"
-      ],
-      "haber_kategorisi": "Su ve Kıyı",
-      "tarama_tarihi": "2026-07-24T13:44:39.799535+00:00"
-    },
-    {
-      "id": "c325bf4976c9",
-      "baslik": "Olaylar Ve Görüşler yazdı : Misakı Milli’nin Temeli: Erzurum Kongresi - Hüner Tuncer - Cumhuriyet",
-      "ozet": "Olaylar Ve Görüşler yazdı : Misakı Milli’nin Temeli: Erzurum Kongresi - Hüner Tuncer Cumhuriyet",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOGZUX3lSR3NoenNkc3NONkRxOWlKc3RqUHViZC1WZXpjTnZzWEc1M3BWSHJnanIySlQ2LV9JMElGS2MtRlk0UFpZUkdjT3RlMWZHc3N6eXgzVHNuT0swZHlBU1h0clpOaVg3SWRlOWVoTFVCcDVycXlDT2lqLTAxZjhhXy1HWVVxUXo3dVluNU1DcVQyZFFTa0NkUVdRb1ZkenJ0YVB0ZFR3WXNkZ1U2dEowUVRybVRLcnU1VQ?oc=5",
-      "tarih": "2026-07-23T04:00:00+03:00",
-      "kaynak": "Murat Ağırel (Cumhuriyet)",
-      "kategori": "Köşe Yazısı",
-      "kaynak_turu": "rss",
-      "icerik_tipi": "kose",
-      "dil": "tr",
-      "eylem": null,
-      "etiketler": [
-        "Köşe & Yorum"
-      ],
-      "haber_kategorisi": "",
-      "tarama_tarihi": "2026-07-26T19:09:41.303923+00:00"
-    },
-    {
-      "id": "2dd3afb36df6",
-      "baslik": "Boğaziçi Üniversitesi Araştırdı: Türkiye’nin İklim Haritası Radikal Biçimde Değişiyor - Para Analiz",
-      "ozet": "Boğaziçi Üniversitesi Araştırdı: Türkiye’nin İklim Haritası Radikal Biçimde Değişiyor Para Analiz",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOd0R1M1NEM09SY00yd1R1NGNzVUVVa3VlRWdPTGJSV0c4YzRYRkcya2k3X2JHa0h2U2M0ZjZaX0xtaHBhMkFUaWxFZ2lhZmhlUHZ6RFRXVGRyWHRhN0ZYUHdrUEFDWkNVem9LcWxwdWMzMDFiTTBnaHBzcVpvZG1ldERmYUJ1dHVvRnJkdjRTdWpGTGZyUFRudzM0cExLa3JGZ2szUjlwQUIxUFk3Q2FnMEZuTnhuVkJQMG00MA?oc=5",
-      "tarih": "2026-07-23T02:38:57+03:00",
-      "kaynak": "Google News",
-      "kategori": "Akademik Makale",
-      "kaynak_turu": "rss",
-      "icerik_tipi": "rapor",
-      "dil": "tr",
-      "eylem": null,
-      "etiketler": [
-        "Rapor & Analiz"
-      ],
-      "haber_kategorisi": "İklim ve Afet",
-      "tarama_tarihi": "2026-07-23T02:42:39.556170+00:00"
     }
   ],
   "uluslararasi": [
+    {
+      "id": "e47e2c4f466b",
+      "baslik": "Seoul welcomes back growing number of otters after habitat rehabilitation",
+      "ozet": "SEOUL — On a winter night in February 2025, Kate and her husband took an evening stroll along the South Korean capital’s snow-covered Seongnae Creek, a tributary that flows into the Han River. But their saunter was disrupted by abrupt splashes in the water. Upon further investigation, the couple lea",
+      "url": "https://news.mongabay.com/2026/12/seoul-welcomes-back-growing-number-of-otters-after-habitat-rehabilitation/",
+      "tarih": "2026-12-08T07:00:58+03:00",
+      "kaynak": "Mongabay",
+      "kategori": "Uluslararası Haber",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "uluslararasi",
+      "dil": "en",
+      "eylem": null,
+      "etiketler": [
+        "Uluslararası"
+      ],
+      "haber_kategorisi": "Maden ve Enerji",
+      "tarama_tarihi": "2026-12-08T05:52:58.044283+00:00"
+    },
+    {
+      "id": "2cb6ea413d1c",
+      "baslik": "Existentially Threatened by a Data Center, This Colorful Fish Moves One Step Closer to Federal Protection",
+      "ozet": "BESSEMER, Ala.—The U.S. Fish and Wildlife Service plans to move forward on a petition seeking protections under the Endangered Species Act for the Birmingham darter, a newly discovered species of fish found only in a few places in central Alabama. The decision comes in the wake of an announcement by",
+      "url": "https://insideclimatenews.org/news/07122026/birmingham-darter-closer-to-endangered-species-status/",
+      "tarih": "2026-12-08T03:30:22+03:00",
+      "kaynak": "Inside Climate News",
+      "kategori": "Uluslararası İklim Haberi",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "uluslararasi",
+      "dil": "en",
+      "eylem": null,
+      "etiketler": [
+        "Uluslararası"
+      ],
+      "haber_kategorisi": "İklim ve Afet",
+      "tarama_tarihi": "2026-12-08T05:52:58.044102+00:00"
+    },
+    {
+      "id": "a8ec4d98be0c",
+      "baslik": "Government failing to protect homes in England from chronic flooding, green groups say",
+      "ozet": "New climate-resilience plan criticised as one in four properties projected to be vulnerable to flooding or coastal erosion by 2050 The government is failing to protect households from chronic flooding, green groups have said, as a long-term plan to increase England’s climate resilience was published",
+      "url": "https://www.theguardian.com/environment/2026/dec/08/government-failing-protect-homes-england-chronic-flooding-green-groups",
+      "tarih": "2026-12-08T03:01:44+03:00",
+      "kaynak": "The Guardian",
+      "kategori": "Uluslararası Haber",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "uluslararasi",
+      "dil": "en",
+      "eylem": null,
+      "etiketler": [
+        "Uluslararası"
+      ],
+      "haber_kategorisi": "",
+      "tarama_tarihi": "2026-12-08T05:52:58.044818+00:00"
+    },
+    {
+      "id": "9740ad801825",
+      "baslik": "Wolves like ‘Guy Fieri’ that coexist with Indigenous groups may live longer, study suggests",
+      "ozet": "Biologists believe wolves live up to 6 years old on average, but scientists recently documented an 11-year-old wolf in coastal British Columbia, Canada. The finding may offer researchers insights into wolf longevity and the role older animals play in their packs, according to a new study. The wolf, ",
+      "url": "https://news.mongabay.com/short-article/2026/12/wolves-like-guy-fieri-that-coexist-with-indigenous-groups-may-live-longer-study-suggests/",
+      "tarih": "2026-12-08T00:42:41+03:00",
+      "kaynak": "Mongabay",
+      "kategori": "Uluslararası Haber",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "uluslararasi",
+      "dil": "en",
+      "eylem": null,
+      "etiketler": [
+        "Uluslararası"
+      ],
+      "haber_kategorisi": "",
+      "tarama_tarihi": "2026-12-08T05:52:58.044303+00:00"
+    },
+    {
+      "id": "7484d40997bf",
+      "baslik": "Sea level rise: At least one-third of land on tropical atolls to ‘become unsafe’ by 2100",
+      "ozet": "More than one-third of “currently safe” land on atolls – low-lying, tropical islands ringed by coral reefs – could be… The post Sea level rise: At least one-third of land on tropical atolls to ‘become unsafe’ by 2100 appeared first on Carbon Brief .",
+      "url": "https://www.carbonbrief.org/sea-level-rise-at-least-one-third-of-land-on-tropical-atolls-to-become-unsafe-by-2100",
+      "tarih": "2026-12-07T23:00:00+03:00",
+      "kaynak": "Carbon Brief",
+      "kategori": "Uluslararası Analiz",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "uluslararasi",
+      "dil": "en",
+      "eylem": null,
+      "etiketler": [
+        "Uluslararası",
+        "Analiz"
+      ],
+      "haber_kategorisi": "",
+      "tarama_tarihi": "2026-12-08T05:52:58.044573+00:00"
+    },
+    {
+      "id": "604aa08faf7a",
+      "baslik": "How one trafficked gorilla shows that wildlife crime is everyone’s business (commentary)",
+      "ozet": "“Bili” is a young trafficked gorilla who was only a few months old when Nigerian customs officers seized her in Lagos after investigators posing as buyers caught two men who had brought her from the north of the country. She spent the next three years at Drill Ranch, a primate rescue and rehabilitat",
+      "url": "https://news.mongabay.com/2026/12/how-one-trafficked-gorilla-shows-why-wildlife-crime-is-everyones-business-commentary/",
+      "tarih": "2026-12-07T22:25:14+03:00",
+      "kaynak": "Mongabay",
+      "kategori": "Uluslararası Haber",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "uluslararasi",
+      "dil": "en",
+      "eylem": null,
+      "etiketler": [
+        "Uluslararası"
+      ],
+      "haber_kategorisi": "",
+      "tarama_tarihi": "2026-12-08T05:52:58.044321+00:00"
+    },
     {
       "id": "f150a62ff9a3",
       "baslik": "Q&A: How the IPCC narrowly avoided a financial ‘precipice’ – and what happens next",
@@ -75365,114 +76375,6 @@
       ],
       "haber_kategorisi": "",
       "tarama_tarihi": "2026-10-09T12:14:45.169290+00:00"
-    },
-    {
-      "id": "be212c661ebe",
-      "baslik": "Dhaka’s waste-to-energy plant face backlash over air pollution",
-      "ozet": "Construction of a power plant that will burn waste to generate electricity at a landfill near Bangladesh’s capital faces strong opposition from nearby communities, who say they fear severe health risks posed by toxic air pollution, reports contributor Eyamin Sajid for Mongabay. The $467 million proj",
-      "url": "https://news.mongabay.com/short-article/2026/10/dhakas-waste-to-energy-plant-face-backlash-over-air-pollution/",
-      "tarih": "2026-10-09T09:54:48+03:00",
-      "kaynak": "Mongabay",
-      "kategori": "Uluslararası Haber",
-      "kaynak_turu": "rss",
-      "icerik_tipi": "uluslararasi",
-      "dil": "en",
-      "eylem": null,
-      "etiketler": [
-        "Uluslararası"
-      ],
-      "haber_kategorisi": "",
-      "tarama_tarihi": "2026-10-09T12:14:45.169332+00:00"
-    },
-    {
-      "id": "4467850a6b2d",
-      "baslik": "Deadly wildfires leave Borneo wildlife scrambling for fresh water",
-      "ozet": "Wildfires in West Kalimantan, Indonesia, are leaving wildlife without fresh water as ponds turn brackish and forest pools dry up, driving animals into villages and toward the coast. Residents and conservation groups are responding by providing water, rescuing affected animals and treating them as sm",
-      "url": "https://news.mongabay.com/2026/10/deadly-wildfires-leave-borneo-wildlife-scrambling-for-fresh-water/",
-      "tarih": "2026-10-09T09:50:53+03:00",
-      "kaynak": "Mongabay",
-      "kategori": "Uluslararası Haber",
-      "kaynak_turu": "rss",
-      "icerik_tipi": "uluslararasi",
-      "dil": "en",
-      "eylem": null,
-      "etiketler": [
-        "Uluslararası"
-      ],
-      "haber_kategorisi": "Maden ve Enerji",
-      "tarama_tarihi": "2026-10-09T12:14:45.169360+00:00"
-    },
-    {
-      "id": "4df4988c4d78",
-      "baslik": "Launch of Africa Energy Bank delayed again in blow to oil and gas hopes",
-      "ozet": "Repeated delays are raising questions about the bank's momentum and whether it can mobilise investment to finance Africa’s oil and gas ambitions in an era of energy transition The post Launch of Africa Energy Bank delayed again in blow to oil and gas hopes appeared first on Climate Home News .",
-      "url": "https://www.climatechangenews.com/2026/10/09/launch-of-africa-energy-bank-delayed-again-in-blow-to-oil-and-gas-hopes/",
-      "tarih": "2026-10-09T08:00:00+03:00",
-      "kaynak": "Climate Home News",
-      "kategori": "Uluslararası Haber",
-      "kaynak_turu": "rss",
-      "icerik_tipi": "uluslararasi",
-      "dil": "en",
-      "eylem": null,
-      "etiketler": [
-        "Uluslararası"
-      ],
-      "haber_kategorisi": "",
-      "tarama_tarihi": "2026-10-09T12:14:45.172110+00:00"
-    },
-    {
-      "id": "c4a41524fd6e",
-      "baslik": "Wildlife Populations Have Plunged Globally, But Some Buck the Trend",
-      "ozet": "A new report paints a dark picture of the state of global wildlife—but also highlights flickers of light where some populations are on the upswing.  Over the past half-century, populations of thousands of vertebrate species across the globe have decreased in size by 73 percent on average, according ",
-      "url": "https://insideclimatenews.org/news/08102026/wildlife-populations-plunge-globally/",
-      "tarih": "2026-10-09T02:57:59+03:00",
-      "kaynak": "Inside Climate News",
-      "kategori": "Uluslararası İklim Haberi",
-      "kaynak_turu": "rss",
-      "icerik_tipi": "uluslararasi",
-      "dil": "en",
-      "eylem": null,
-      "etiketler": [
-        "Uluslararası"
-      ],
-      "haber_kategorisi": "İklim ve Afet",
-      "tarama_tarihi": "2026-10-09T03:29:50.991197+00:00"
-    },
-    {
-      "id": "e50710568172",
-      "baslik": "Counterfeit seeds threaten African farmers’ crops and climate resilience: Study",
-      "ozet": "In Africa, high-quality seeds can produce improved crops with enhanced nutrition, pest-resistance, and drought tolerance. However, such seeds for maize, vegetables, and cereal crops can be indistinguishable from counterfeit, or “fake” seeds. That’s creating a massive potential for fraud in seed qual",
-      "url": "https://news.mongabay.com/short-article/2026/10/counterfeit-seeds-threaten-african-farmers-crops-and-climate-resilience-study/",
-      "tarih": "2026-10-08T23:41:11+03:00",
-      "kaynak": "Mongabay",
-      "kategori": "Uluslararası Haber",
-      "kaynak_turu": "rss",
-      "icerik_tipi": "uluslararasi",
-      "dil": "en",
-      "eylem": null,
-      "etiketler": [
-        "Uluslararası"
-      ],
-      "haber_kategorisi": "",
-      "tarama_tarihi": "2026-10-08T22:37:09.683555+00:00"
-    },
-    {
-      "id": "016a3169acc2",
-      "baslik": "Scientists discover 180,000 giant tortoises on one Seychelles island",
-      "ozet": "Free-roaming Aldabra population far exceeds human population of Seychelles after decades-long recovery programme A survey of the world’s largest free-roaming giant tortoise population has discovered that the once endangered species is thriving. A population of Aldabra giant tortoises lives on an isl",
-      "url": "https://www.theguardian.com/environment/2026/oct/08/researchers-find-180000-giant-tortoises-living-on-island-in-seychelles",
-      "tarih": "2026-10-08T23:20:31+03:00",
-      "kaynak": "The Guardian",
-      "kategori": "Uluslararası Haber",
-      "kaynak_turu": "rss",
-      "icerik_tipi": "uluslararasi",
-      "dil": "en",
-      "eylem": null,
-      "etiketler": [
-        "Uluslararası"
-      ],
-      "haber_kategorisi": "",
-      "tarama_tarihi": "2026-10-08T22:37:09.684073+00:00"
     }
   ],
   "ekosistem": [
