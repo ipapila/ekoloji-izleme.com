@@ -1,15 +1,374 @@
 {
   "meta": {
-    "guncelleme": "2026-12-24T06:58:55.415251+03:00",
+    "guncelleme": "2026-12-24T15:55:31.912798+03:00",
     "toplam_haber": 2000,
     "toplam_rapor": 920,
     "toplam_makale": 1000,
     "toplam_ulus": 1000,
     "toplam_ekosistem": 1000,
-    "dagitici_calistirma": "2026-12-24T04:01:25.143518+00:00",
-    "aylik_budama": "2026-12-24T04:01:25.491884+00:00"
+    "dagitici_calistirma": "2026-12-24T12:57:59.969948+00:00",
+    "aylik_budama": "2026-12-24T12:58:00.407216+00:00"
   },
   "haberler": [
+    {
+      "id": "cdb14db6f4c2",
+      "baslik": "Orman İşletme Müdürlüğü ekiplerinden örnek davranış - GazeteRize",
+      "ozet": "Orman İşletme Müdürlüğü ekiplerinden örnek davranış GazeteRize",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdmc1eG9zZS00RVdUd2hLN0kxNmplOXBJM0d1QllDVUxiamlBYmxJMmFOLTYta1R6aFRfTF9peWl6bU1mVzFEWU5TTUdTS3ROY2owalZMODJ3MWJZd0hEdW10YUprb0JxYkJXRm5zVWpQd3dQaTM4S1FfQzVfcHpicnNYdWU?oc=5",
+      "tarih": "2026-12-24T15:36:15+03:00",
+      "kaynak": "Gazete Rize",
+      "kategori": "Yerel / Karadeniz",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "haber",
+      "dil": "tr",
+      "eylem": null,
+      "etiketler": [],
+      "haber_kategorisi": "Orman ve Doğa",
+      "tarama_tarihi": "2026-12-24T12:55:31.870990+00:00",
+      "_haber_kat": "Orman ve Doğa"
+    },
+    {
+      "id": "b0bdbe7f1670",
+      "baslik": "Iğdır İl Tarım ve Orman Müdürlüğüne Ayhan Özdemir atandı - Erzurum Günebakış",
+      "ozet": "Iğdır İl Tarım ve Orman Müdürlüğüne Ayhan Özdemir atandı Erzurum Günebakış",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPamZmX3I0bVhqMEtZazZWNVRrQlBmaFl5VjlZZG02VFp6LW8xVlhjTEl1ODM4UDRKdmF4NzFjdEQwa05QNm0yWHBVb2tOVVZQOVAxYVQzcHNfQkFubkxTSVJvUzJ6VEY5Rzlsc0xoVktGQVJjTUdOYXJKbHJJSG5LbV9ZZXFiWDhNN0xBN1VpYlk0anZsemdLT2I0elprbUE?oc=5",
+      "tarih": "2026-12-24T15:14:42+03:00",
+      "kaynak": "Google News",
+      "kategori": "Yerel / Kuzeydoğu",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "haber",
+      "dil": "tr",
+      "eylem": null,
+      "etiketler": [
+        "Çiftçi & Köylü Sorunları"
+      ],
+      "haber_kategorisi": "Orman ve Doğa",
+      "tarama_tarihi": "2026-12-24T12:55:31.882712+00:00",
+      "_haber_kat": "Orman ve Doğa"
+    },
+    {
+      "id": "0f3822c62c8a",
+      "baslik": "Hatunsuyu, Kaynarca ve Kıraç, Kuzey Çevre Yolu'na Bağlanacak - Malatya Haber",
+      "ozet": "Hatunsuyu, Kaynarca ve Kıraç, Kuzey Çevre Yolu'na Bağlanacak Malatya Haber",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPS1BMMGtHWWxTNVJtVXc2OEZvMHdxaFdoa2JORzYxa2RxQmEycVU4N3dCaHNCNFFYTUh3c3Z4a3JCY096bGVfdzZEd0otQzVVRkRWMkwyT19xYm9FTFVESEVFbVJ2Z0xBSU9LbzBzd0VUWGN2aXVlRlBSWkFJeVctNDhUSGRQc0dYUWc?oc=5",
+      "tarih": "2026-12-24T15:06:00+03:00",
+      "kaynak": "Google News",
+      "kategori": "Yerel / Doğu Anadolu",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "haber",
+      "dil": "tr",
+      "eylem": null,
+      "etiketler": [],
+      "haber_kategorisi": "",
+      "tarama_tarihi": "2026-12-24T12:55:31.881400+00:00",
+      "_haber_kat": "Kategorisiz"
+    },
+    {
+      "id": "c6bf446bc888",
+      "baslik": "Kilis'te 436 hektarlık orman alanı yeniden yeşertiliyor - GazeteRize",
+      "ozet": "Kilis'te 436 hektarlık orman alanı yeniden yeşertiliyor GazeteRize",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYjVxdzJLbEN2bmphZlFOckR2ZGIxaklhOWMycU1kWXdqWVZfUHhUMzIyQjlIcDdMUWdJcW1SVGh2UmpibXdmUS1ldHJEeTZxTkt1MjBjd1VPZ3RtYWNTMGdiaGs1LXRvaXNqc2RvUFM4UWg1TEc0NEp2V1BMVG9OandETXB4MlhQ?oc=5",
+      "tarih": "2026-12-24T14:39:54+03:00",
+      "kaynak": "Gazete Rize",
+      "kategori": "Yerel / Karadeniz",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "haber",
+      "dil": "tr",
+      "eylem": null,
+      "etiketler": [],
+      "haber_kategorisi": "Orman ve Doğa",
+      "tarama_tarihi": "2026-12-24T12:55:31.871124+00:00",
+      "_haber_kat": "Orman ve Doğa"
+    },
+    {
+      "id": "aebf4989a627",
+      "baslik": "Edirne Belediyesi, kent genelinde yürüttüğü çevre düzenleme çalışmaları kapsamında Yıldız Parkı çevresinde bordür ve yol kenarı düzenleme çalışmalarını sürdürüyor. Belediye ekipleri tarafından gerçekleştirilen çalışmalar kapsamında park çevresindeki yol k - Instagram",
+      "ozet": "Edirne Belediyesi, kent genelinde yürüttüğü çevre düzenleme çalışmaları kapsamında Yıldız Parkı çevresinde bordür ve yol kenarı düzenleme çalışmalarını sürdürüyor. Belediye ekipleri tarafından gerçekleştirilen çalışmalar kapsamında park çevresindeki yol k Instagram",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5yYlBCRHp2QkdRMEZyZWNHNXRjTWJTdzBkN0hoemQyeEkyWE9BVEh1NzVnaUFQSnR2Ql9uZ01rN2p5RC1LYnZJZ1pSR2tKOW4xZFE?oc=5",
+      "tarih": "2026-12-24T14:39:36+03:00",
+      "kaynak": "Google News",
+      "kategori": "Yerel / Trakya",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "haber",
+      "dil": "tr",
+      "eylem": null,
+      "etiketler": [],
+      "haber_kategorisi": "",
+      "tarama_tarihi": "2026-12-24T12:55:31.877621+00:00",
+      "_haber_kat": "Kategorisiz"
+    },
+    {
+      "id": "341a7098c91f",
+      "baslik": "Zonguldak’ta maden göçüğünde 3 sanığın yargılanması sürdü - Canlı Gaste",
+      "ozet": "Zonguldak’ta maden göçüğünde 3 sanığın yargılanması sürdü Canlı Gaste",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaUVpZDU3dWtLeXhyNmpJbTJPRjlldW1Lay1OTk1zcER0YURfYl9wZV9jX2REd2lnSlVPR0sxWm9aem10WGVhZjZVcUpRaFRUYUlkSWZQUTAxVXRqMVBkZHA4TXoyRFdmNjlWc0pBZkx5RUk0QUUwdERlR2tacXctdi1RSG1PNnhBOGlNZkZJTEEyRHZUTVo0?oc=5",
+      "tarih": "2026-12-24T14:36:00+03:00",
+      "kaynak": "Google News",
+      "kategori": "Yerel / Zonguldak",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "haber",
+      "dil": "tr",
+      "eylem": "Hukuk & Dava",
+      "etiketler": [],
+      "haber_kategorisi": "Hukuki Süreçler",
+      "tarama_tarihi": "2026-12-24T12:55:31.868714+00:00",
+      "_haber_kat": "Maden ve Enerji"
+    },
+    {
+      "id": "70a10e8ea772",
+      "baslik": "YILDIZ PARKI'NDA ÇEVRE DÜZENLEMESİ - Edirne Gazetesi",
+      "ozet": "YILDIZ PARKI'NDA ÇEVRE DÜZENLEMESİ Edirne Gazetesi",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOWNyVHlKY01hY2poeExMNjZfU192enBQeERNN3QyMzVvVDE3UXVkOG9uREozRkpRMGk1Z2ZsSkpaVXhfaWdROGdxY0ZFdlAzMzl5ZGxWU1ZyYVZkOHNLN1VITHBkR0hJamN2Wk5TN09tMVFqYnpMNU9nVWd4OUlhTA?oc=5",
+      "tarih": "2026-12-24T14:34:08+03:00",
+      "kaynak": "Google News",
+      "kategori": "Yerel / Trakya",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "haber",
+      "dil": "tr",
+      "eylem": null,
+      "etiketler": [],
+      "haber_kategorisi": "",
+      "tarama_tarihi": "2026-12-24T12:55:31.877544+00:00",
+      "_haber_kat": "Kategorisiz"
+    },
+    {
+      "id": "7c4970bc9fda",
+      "baslik": "Dalaman Akköprü Barajı’nda dron destekli su ürünleri denetimi - Muğla Yenigün",
+      "ozet": "Dalaman Akköprü Barajı’nda dron destekli su ürünleri denetimi Muğla Yenigün",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUTZqa3E4ZEtxbVdyZ3RFMmVTSmd0R055cHlEZzNPaUZLWmpXZlFueEFFUVptWWh6dzRLdTFQN1Z3UnREOWxURkI0ZDVMbVRXZ3dxZ1lSWktYOHU5MWtMazh0dHNmNXpVVXR3NzZJejlFTWcwZHZMZUhTdkxSWWhtNWh1N1Jhc2RJYzdialhzVml4NkRS?oc=5",
+      "tarih": "2026-12-24T14:29:07+03:00",
+      "kaynak": "Muğla Yenigün",
+      "kategori": "Yerel / Muğla",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "haber",
+      "dil": "tr",
+      "eylem": null,
+      "etiketler": [],
+      "haber_kategorisi": "Maden ve Enerji",
+      "tarama_tarihi": "2026-12-24T12:55:31.871869+00:00",
+      "_haber_kat": "Kategorisiz"
+    },
+    {
+      "id": "66830f47c0cc",
+      "baslik": "Türkiye’nin Güncellenmiş İklim Değişikliği Azaltım Stratejisi Neler İçeriyor?",
+      "ozet": "Güncellenen İklim Değişikliği Azaltım Stratejisi ve Eylem Planı, kömürün elektrik üretimindeki payının azaltılmasına vurgu yapsa da fosil yakıtlardan çıkış için net bir takvim açıklamıyor ve tartışmalı karbon yakalama teknolojilerine kapı aralıyor. Uzmanlar, planda bir yandan karbon yutaklarını güçl",
+      "url": "https://www.iklimhaber.org/turkiyenin-guncellenmis-iklim-degisikligi-azaltim-stratejisi-neler-iceriyor/",
+      "tarih": "2026-12-24T13:39:41+03:00",
+      "kaynak": "İklim Haber",
+      "kategori": "İklim",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "rapor",
+      "dil": "tr",
+      "eylem": "Direniş & Eylem",
+      "etiketler": [
+        "İklim Olayları",
+        "Yaban Hayatı İzleme",
+        "Rapor & Analiz"
+      ],
+      "haber_kategorisi": "İklim ve Afet",
+      "tarama_tarihi": "2026-12-24T12:55:31.863625+00:00",
+      "_haber_kat": "İklim ve Afet"
+    },
+    {
+      "id": "c4a253a7a8e2",
+      "baslik": "Uluslararası İklim Danışmanları: COP’ların Yapısı Değişmeli",
+      "ozet": "2027’de Etiyopya’nın ev sahipliğinde gerçekleşecek COP32 zirvesi hazırlıkları sürerken uluslararası iklim danışmanları, BM iklim zirvelerinin mevcut formatının yeniden düzenlenmesi çağrısında bulundu. Müzakerelerin, liderler zirvesinin ve sergilerin birbirinden ayrılmasının hem ev sahibi ülkelerin m",
+      "url": "https://www.iklimhaber.org/uluslararasi-iklim-danismanlari-coplarin-yapisi-degismeli/",
+      "tarih": "2026-12-24T13:29:07+03:00",
+      "kaynak": "İklim Haber",
+      "kategori": "İklim",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "haber",
+      "dil": "tr",
+      "eylem": null,
+      "etiketler": [
+        "İklim Olayları"
+      ],
+      "haber_kategorisi": "İklim ve Afet",
+      "tarama_tarihi": "2026-12-24T12:55:31.863648+00:00",
+      "_haber_kat": "İklim ve Afet"
+    },
+    {
+      "id": "8e0a6f193fb2",
+      "baslik": "Safranbolu’da Oybirliğiyle Kamulaştırma Kabul Edildi! İşte Detaylar - Karabük Derin Haber",
+      "ozet": "Safranbolu’da Oybirliğiyle Kamulaştırma Kabul Edildi! İşte Detaylar Karabük Derin Haber",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPS2ROMXp5cWlQaExuQlZ0TFlJRS1wNm94RFlOTXdIYl9tdVN1UHpYdVlCbjczcmQ2VmJKNEVodU9OS1UzN2J1d0NzTjlHMUE2RGFnRm42VTQ3aXZzQ2ZYaGo5WEFqRjBOZ3VLVDNwY3p0VDNadUdRMG5qQTNLdHpjOE5jZDRlcmNsSmZGenllRlZWMVc5VVhyRkkxenNRMlFs?oc=5",
+      "tarih": "2026-12-24T12:32:00+03:00",
+      "kaynak": "Google News",
+      "kategori": "Yerel / Batı Karadeniz",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "haber",
+      "dil": "tr",
+      "eylem": null,
+      "etiketler": [],
+      "haber_kategorisi": "Maden ve Enerji",
+      "tarama_tarihi": "2026-12-24T12:55:31.870094+00:00",
+      "_haber_kat": "Maden ve Enerji"
+    },
+    {
+      "id": "5b9e3a027b1c",
+      "baslik": "Muğla Çevre İl Müdürlüğü taşınıyor! Yeni adresi ve otobüs saatleri belli oldu - Muğla Yenigün",
+      "ozet": "Muğla Çevre İl Müdürlüğü taşınıyor! Yeni adresi ve otobüs saatleri belli oldu Muğla Yenigün",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeTZWYzZmcFpzRFU4QTk1ejJGSTFmdW1HN2ZGVDhNbHl6aGRwWWdvd01oNGQ5dmZSYVItMlZvTlRqZk9KRTREX1pXUGxhRHljZW1Nazk3TXRtamlCQTFwUWFLZGVMYjRVaDNSd0hTSzNQelBIb29icVUyaUZRc0xtOXlIQ3JHa1IzdUs5SHNWWHJLTFpLWjZzaEVqSkpLdWJDa0h1UVVHVjVWQQ?oc=5",
+      "tarih": "2026-12-24T12:19:20+03:00",
+      "kaynak": "Muğla Yenigün",
+      "kategori": "Yerel / Muğla",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "haber",
+      "dil": "tr",
+      "eylem": null,
+      "etiketler": [],
+      "haber_kategorisi": "",
+      "tarama_tarihi": "2026-12-24T12:55:31.872054+00:00",
+      "_haber_kat": "Kategorisiz"
+    },
+    {
+      "id": "2fe185ee0366",
+      "baslik": "Biga'da arıcılara orman yangınlarıyla mücadele eğitimi verildi - GazeteRize",
+      "ozet": "Biga'da arıcılara orman yangınlarıyla mücadele eğitimi verildi GazeteRize",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNWNpTkZGMGFrUnRTZkxoblBlMXlVekFmVWwtTXB4MXpnZy02YVNONW9HbllCY1FXQXpoTjlYMnJ2bzRaQXBTUGl5bXhKU2tkVkRqR28xWERaSnk3cGtxSGREazZPWXVwVFN2bkhKM3BXbXByQ05WNWJReHV5R19KZTg5VWNWNURxN1JjdDlpaHdxQQ?oc=5",
+      "tarih": "2026-12-24T12:10:56+03:00",
+      "kaynak": "Gazete Rize",
+      "kategori": "Yerel / Karadeniz",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "rapor",
+      "dil": "tr",
+      "eylem": null,
+      "etiketler": [
+        "Rapor & Analiz"
+      ],
+      "haber_kategorisi": "Orman ve Doğa",
+      "tarama_tarihi": "2026-12-24T12:55:31.870813+00:00",
+      "_haber_kat": "İklim ve Afet"
+    },
+    {
+      "id": "a2e61345b958",
+      "baslik": "Kars Tarım ve Orman İl Müdürü Aydın, 2026 çalışmalarını ve 2027 hedeflerini görüştü - Son Dakika",
+      "ozet": "Kars Tarım ve Orman İl Müdürü Aydın, 2026 çalışmalarını ve 2027 hedeflerini görüştü Son Dakika",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeWk0dWwzLUNoSzFjOFYzb3JuNVRBZEtBbWxCZFFlc1FNMVFObkRiMDQyVWo0cXM3aVlnaVRXbGo2ZWFfdFN6T1dlVks5R21XSFlreWFZUFpvYnhRd3NfaXdJT2dfM045ZlA2UF9FNGwyNW9nVkZ2Ny0zYXJ1WXZ3c3NteERlejJBZUN6TkdkSWRfd9IBjwFBVV95cUxNYVRoOTlsQWthMEtEQWduYWk2Y192VjQxVWdHVG51Mkxval9LbFFrSmVLOC1EM1ZoRmI5eWQ5SHZjeFRyMzVkSVdYenFpS2FFb1hyNWwycDFLSnRPUHpYaTE0cmxuOXZUU19hUURHYWZycE83dG9KcFVKWFZiLUliSE9BMVIxVUMyUFJWS0JwSQ?oc=5",
+      "tarih": "2026-12-24T11:53:36+03:00",
+      "kaynak": "Google News",
+      "kategori": "Yerel / Kuzeydoğu",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "kose",
+      "dil": "tr",
+      "eylem": null,
+      "etiketler": [
+        "Çiftçi & Köylü Sorunları",
+        "Köşe & Yorum"
+      ],
+      "haber_kategorisi": "Orman ve Doğa",
+      "tarama_tarihi": "2026-12-24T12:55:31.882683+00:00",
+      "_haber_kat": "Orman ve Doğa"
+    },
+    {
+      "id": "96889eb01cbe",
+      "baslik": "Kars Tarım ve Orman İl Müdürlüğü 2026’yı değerlendirdi, 2027 hedeflerini belirledi - Haberler",
+      "ozet": "Kars Tarım ve Orman İl Müdürlüğü 2026’yı değerlendirdi, 2027 hedeflerini belirledi Haberler",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQkwya2NxSjdRbllRQTNvSzZ4Y3hHWmZOTU9MVTN3azhUTkphckx0cF9taUQ5aFhYdHlJel9FdDlPaTZrZURQVzlRcG9DeGowTEpoRFBpRkJlWkNnaUozY2RJakRDVUpiN1BEa2FETW9ZVXVuMHY3QkdabHR4T3ZrcnEtcDAzeks2N01LQjdEZDJmZ9IBjwFBVV95cUxPTmVBUU1iLXFlbU5VUmV1VUFGMVRJUzlxRkRmTHEwVERCRjAtd2F1WFAxN0YyN2JKWmNnVjVXTG9sZTNjX2h1enpmT3BqTVU3TkhxcHk2XzFiajJ5TjRwZE85bXdNOWVER1plSjVyMm1SQ1dmVDN2LVJxTDdfTFNRN2JMX1YybmNVQ0VYdjRzRQ?oc=5",
+      "tarih": "2026-12-24T11:49:19+03:00",
+      "kaynak": "Google News",
+      "kategori": "Yerel / Kuzeydoğu",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "haber",
+      "dil": "tr",
+      "eylem": null,
+      "etiketler": [
+        "Çiftçi & Köylü Sorunları"
+      ],
+      "haber_kategorisi": "Orman ve Doğa",
+      "tarama_tarihi": "2026-12-24T12:55:31.882741+00:00",
+      "_haber_kat": "Orman ve Doğa"
+    },
+    {
+      "id": "c6d91e61d7c9",
+      "baslik": "Adana'da hava kirliliği 175 seviyesine ulaştı, uzman risk gruplarını açıkladı - Son Dakika",
+      "ozet": "Adana'da hava kirliliği 175 seviyesine ulaştı, uzman risk gruplarını açıkladı Son Dakika",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdzZwY29vbGVpZW9DdDRaYS1Md0s4UF9scUxvdm1Tcy1UQjRKOWlWZUh3NFN1eGVNMlN2eDBOQWRYVllubjhtTi02d3BfSjZrRjZ1bUFmWWJkd3lSamRmekl5cXpwemhlb0wxSlo3SndUNXR1MlZJTEc1azJmZlZJMmFERlpHX3hkQlE4UFkwcndmVEswNU1hUtIBlgFBVV95cUxNWENHeUZlUktaUFllREtCMThVNWZLTEdxelNLRW04eFY2MTUwYVBpXzY5NlppN29SZFd1VDhQbEo1bFFvMk96VmNyQ0RBdTNLRmNVVnFsa0x6U094a0I2cHZGdURadkhoYXRJZkxyVU14QUVvN1JrQXYzdDlGOGlFZkpldkNSUHNxazRvN0VzVk85ZHlPeFE?oc=5",
+      "tarih": "2026-12-24T10:36:28+03:00",
+      "kaynak": "Google News",
+      "kategori": "Yerel / Akdeniz",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "haber",
+      "dil": "tr",
+      "eylem": null,
+      "etiketler": [],
+      "haber_kategorisi": "Su ve Kıyı",
+      "tarama_tarihi": "2026-12-24T12:55:31.875209+00:00",
+      "_haber_kat": "İklim ve Afet"
+    },
+    {
+      "id": "4d4702428d71",
+      "baslik": "Başkentte hava kirliliği tehlikeli seviyede - Başkent Gazetesi",
+      "ozet": "Başkentte hava kirliliği tehlikeli seviyede Başkent Gazetesi",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbXRoT2dXMVdtaDBfTDhNQXJpZXpJUXYtdWFsdGJGVUY3V1k2aC1SWnJJeG43dDRYeGNjWWlFOUl4SHZDWVJpWVNaN1FZUGwtT0QwWkRBT1d5M09wb2pnMC1DajVoam0ybzVPQ1g3cWk0UVlnUl8yQXpveWtSTEVzWlJB?oc=5",
+      "tarih": "2026-12-24T10:27:00+03:00",
+      "kaynak": "Google News",
+      "kategori": "Yerel / Ankara",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "haber",
+      "dil": "tr",
+      "eylem": null,
+      "etiketler": [],
+      "haber_kategorisi": "",
+      "tarama_tarihi": "2026-12-24T12:55:31.878738+00:00",
+      "_haber_kat": "İklim ve Afet"
+    },
+    {
+      "id": "c81c61cafb56",
+      "baslik": "Türkiye’de Siber Güvenlik Harcamaları 113,4 Milyar TL’ye Ulaştı - Çevre Gazetesi",
+      "ozet": "Türkiye’de Siber Güvenlik Harcamaları 113,4 Milyar TL’ye Ulaştı Çevre Gazetesi",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNM29yVWtfUWZnamk0ZnpEVHd0VjNGY2R2d3BzejljZTE2X2pXRGRuUUZYUlhkUTZWM3dhUGxSR2tlQm1lbURrajhjRVZIcGpaaXNaZ2ptVmxvWDZwR3FOOUdYOEo3c1plUERwT1VYUU16Ym1GMzFhUWhpUDV6bk0zcjN6VXNuRXFiVUl3OERR?oc=5",
+      "tarih": "2026-12-24T10:08:46+03:00",
+      "kaynak": "Google News",
+      "kategori": "Çevre İhlali",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "haber",
+      "dil": "tr",
+      "eylem": null,
+      "etiketler": [
+        "Ekolojik İhlal"
+      ],
+      "haber_kategorisi": "",
+      "tarama_tarihi": "2026-12-24T12:55:31.864229+00:00",
+      "_haber_kat": "Maden ve Enerji"
+    },
+    {
+      "id": "bc88349319ba",
+      "baslik": "Tekirdağ Muratlı'da doğaya bırakılan siyah atık madde çevre kirliliğine yol açtı - Haberler",
+      "ozet": "Tekirdağ Muratlı'da doğaya bırakılan siyah atık madde çevre kirliliğine yol açtı Haberler",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQm5Bb3NhT25Ha1ZRSXdqZFlnWFVTa2Rvc1hybUdSZWozX09fbEpHWnAzbEVid3RyQkhNTWF6S05QYkpzZzlDd0JnelFaZzlZZV9BX1VtNUxOcjhrMUpnLXRpdWtESWhBaUlNQnBKTnhSODhHbzRVZi13V1Y5MDVoNGY3S01Vem5GUFBzYTlENENZS0hBdjhlSG5zc9IBmAFBVV95cUxNdzlpYy05ZEJ2QnBqbTJNMXdDdjlTVmdTVmY5cmxIUnM5ejdYSWJCWEtqZy11bnh4V2Y5OUtuTWZTX0FuNzljVldRNndIWGNmcXVGTl9XNFZKNUdSZE5JR3VTY2NkajZxWkhOMGF2cndONHRkSy1DYllMbHlEQVVBZTdUbXRLenpiaTRYVEZ5bnZUZ0RiQ1dqYQ?oc=5",
+      "tarih": "2026-12-24T09:37:21+03:00",
+      "kaynak": "Google News",
+      "kategori": "Yerel / Trakya",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "haber",
+      "dil": "tr",
+      "eylem": null,
+      "etiketler": [],
+      "haber_kategorisi": "",
+      "tarama_tarihi": "2026-12-24T12:55:31.877576+00:00",
+      "_haber_kat": "Kategorisiz"
+    },
+    {
+      "id": "bfa3f4c64327",
+      "baslik": "Hatay'da çıkan orman yangını söndürüldü - Milliyet",
+      "ozet": "Hatay'da çıkan orman yangını söndürüldü Milliyet",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQUFhMldQOWxieDZjVkZZUjl4NGRqZkp0N2c3RmExYUdWRlBQSmhuMFRfY2FWQUtkQ0Z6dWtKbjRuTVZfQWcwYjRoVVBCakZzcXE2VHg0cEMzaENrN1FBYm5kVDRkX0VQRGZ6MTdjZnV2WGpJZTlCNHh5MV9FN2tZbnFWcWU0d0J2QnhESER3Z3pZQy14NU44cWU4MA?oc=5",
+      "tarih": "2026-12-24T09:29:44+03:00",
+      "kaynak": "Google News",
+      "kategori": "Yerel / Hatay",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "haber",
+      "dil": "tr",
+      "eylem": null,
+      "etiketler": [
+        "Bitki Örtüsü & Habitatlar"
+      ],
+      "haber_kategorisi": "Orman ve Doğa",
+      "tarama_tarihi": "2026-12-24T12:55:31.873833+00:00",
+      "_haber_kat": "İklim ve Afet"
+    },
     {
       "id": "2071bfa255ab",
       "baslik": "Kaçak maden ocağındaki kazada 3 şüpheli tutuklandı - Çukurova Gazetesi",
@@ -77,6 +436,23 @@
       "haber_kategorisi": "İklim ve Afet",
       "tarama_tarihi": "2026-12-24T03:58:55.386083+00:00",
       "_haber_kat": "İklim ve Afet"
+    },
+    {
+      "id": "44625a7881f8",
+      "baslik": "Muğla’nın Çevre Çalışmaları Avrupa’da Ödül Getirdi - Muğla Gazetesi",
+      "ozet": "Muğla’nın Çevre Çalışmaları Avrupa’da Ödül Getirdi Muğla Gazetesi",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZG5uWk8zT3FvZVNEZG5sUHdqZjVkYVZEQjAtNW1PTzF4SDl2SEtPMTVYRFFMSzhtVEt0NTh2MmNRdWloMEZHcWl4T1NSSlJCajloYjBPNnRyWmVoOGNmX1l5T2RLUVpCTzZNWll0RldVYTJfZzhWckVsanY2YTR2OV9fX3JZeTN6Y0gxMmJZWS1QVmtkdEJ6emNVaS1MMFVUY3RlT1paOGU?oc=5",
+      "tarih": "2026-12-23T23:21:26+03:00",
+      "kaynak": "Muğla Gazetesi",
+      "kategori": "Yerel / Muğla",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "haber",
+      "dil": "tr",
+      "eylem": null,
+      "etiketler": [],
+      "haber_kategorisi": "",
+      "tarama_tarihi": "2026-12-24T12:55:31.871714+00:00",
+      "_haber_kat": "Kategorisiz"
     },
     {
       "id": "f28e4a6ee12b",
@@ -1284,6 +1660,23 @@
       "_haber_kat": "Hukuki Süreçler"
     },
     {
+      "id": "7737a2dc3c2f",
+      "baslik": "Muğla Çevre İl Müdürlüğü Çevre Dostu Yeni Hizmet Binasına Taşınıyor - Muğla Gazetesi",
+      "ozet": "Muğla Çevre İl Müdürlüğü Çevre Dostu Yeni Hizmet Binasına Taşınıyor Muğla Gazetesi",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQc3dJUEYtOXA4bERVSXRjTk9Ed1Y0OFp6QV9XWG1YdUpMSm82WDg2ZnpPY2tCY2FWWlg1R2ZVMG5ieE0yUVJaeERyMzZtcUEtVVE5WHFjQ3pqTWRDNTQ4X2EwRzhjNWtOSWVZbjdBel9BX1NxNVZWM3lpYUdQRXBHdVNXQ1JxN1Zoai12N0tMaHJVVTNpbUZVOHFGdXN5SGl6ZFdmczFEZWR2aGItZEJLYnk3OFN2MU9pbHgxT3lYV2hYQQ?oc=5",
+      "tarih": "2026-12-22T23:44:01+03:00",
+      "kaynak": "Muğla Gazetesi",
+      "kategori": "Yerel / Muğla",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "haber",
+      "dil": "tr",
+      "eylem": null,
+      "etiketler": [],
+      "haber_kategorisi": "",
+      "tarama_tarihi": "2026-12-24T12:55:31.871629+00:00",
+      "_haber_kat": "Kategorisiz"
+    },
+    {
       "id": "26b7c66d28d1",
       "baslik": "Amasya Orman Bölge Müdürlüğü’nde Yıl Sonu Değerlendirmesi: 2027 Hedefleri Belirlendi - Objektif Amasya",
       "ozet": "Amasya Orman Bölge Müdürlüğü’nde Yıl Sonu Değerlendirmesi: 2027 Hedefleri Belirlendi Objektif Amasya",
@@ -1892,6 +2285,23 @@
       "_haber_kat": "İklim ve Afet"
     },
     {
+      "id": "426665dabea9",
+      "baslik": "Kazdağları'nda Avrupa bankası destekli 848 milyon dolarlık altın madenine tepki - Bianet",
+      "ozet": "Kazdağları'nda Avrupa bankası destekli 848 milyon dolarlık altın madenine tepki Bianet",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbU1vQk5jN0pNYWU4cm10SGJlTC13dFRRUTJRWll1YXhLTk0tbG44UTBlSTVPTEpOaW8zaU8zbGdEX05qQW1JMlVyVzlNNmU3aEhEWnpnRWU2akY3YWJ3c25rUm9DOUNqa2k4WTFOSTFhRHppXzVTZzJDT2s5NHpJX1dOMEZDQUNON0RYWFVKeDFMeU9mRHQ5NXFiQS00bUdvVTFmNVhlZlRIaEVzcWVNRQ?oc=5",
+      "tarih": "2026-12-22T12:40:00+03:00",
+      "kaynak": "Bianet Bölgesel",
+      "kategori": "Yerel / Çevre",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "haber",
+      "dil": "tr",
+      "eylem": null,
+      "etiketler": [],
+      "haber_kategorisi": "Maden ve Enerji",
+      "tarama_tarihi": "2026-12-24T12:55:31.882626+00:00",
+      "_haber_kat": "Maden ve Enerji"
+    },
+    {
       "id": "958d78616e79",
       "baslik": "Amasra'daki maden ocağı patlamasında bir işçi daha yaşamını yitirdi - Sendika.Org",
       "ozet": "Amasra'daki maden ocağı patlamasında bir işçi daha yaşamını yitirdi Sendika.Org",
@@ -2198,6 +2608,23 @@
       "_haber_kat": "Maden ve Enerji"
     },
     {
+      "id": "3a60a20a2318",
+      "baslik": "Bartın’daki maden faciasından bir acı haber daha! - 61SAAT",
+      "ozet": "Bartın’daki maden faciasından bir acı haber daha! 61SAAT",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBZaFVUZXd3UTd4VTFyRHFCMnNDWkQ5NU5nOXVXa1plaFlOUDBSajNKZzRCNk1BakU5UWdPbV95QWROVmpEYXFhOFRNYjdfXzFhSWxHZFVwTHVGaDhRQjBYZDVnYndMX0Y3OHpnYUVzUDhBMEF5UlZaVlpn?oc=5",
+      "tarih": "2026-12-22T08:22:00+03:00",
+      "kaynak": "Google News",
+      "kategori": "Yerel / Batı Karadeniz",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "haber",
+      "dil": "tr",
+      "eylem": null,
+      "etiketler": [],
+      "haber_kategorisi": "Maden ve Enerji",
+      "tarama_tarihi": "2026-12-24T12:55:31.870538+00:00",
+      "_haber_kat": "Maden ve Enerji"
+    },
+    {
       "id": "419cbcf6bb6d",
       "baslik": "Bartın'daki maden faciasında bir işçi daha hayatını kaybetti - soL Haber",
       "ozet": "Bartın'daki maden faciasında bir işçi daha hayatını kaybetti soL Haber",
@@ -2456,6 +2883,25 @@
       ],
       "haber_kategorisi": "Yaban Hayatı",
       "tarama_tarihi": "2026-12-21T23:53:58.994342+00:00",
+      "_haber_kat": "Maden ve Enerji"
+    },
+    {
+      "id": "f84e1daa396c",
+      "baslik": "Selahattin Demirtaş: Demokratik haklarımızı kendimiz elde edeceğiz - Gazete Pencere",
+      "ozet": "Selahattin Demirtaş: Demokratik haklarımızı kendimiz elde edeceğiz Gazete Pencere",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWlVjS0I0Ym9VSzllaDBKUHRacU91NlRlMWRjclNaVUV0c3l0NFN6UDRySWxTNkxJZXd5bUEzSUJqeHAtb3g4a05VX3hzdVFQenIyeUpFcTYzWjlsR0JEUU1FVC1EdWJuS0lLeEFRVEM3MnpmQjJPMjM3bTNMYmZ4bVR6TmxYSjlHYlRqTjd0b3d4TzZRaFlFZzFtVmxORGVOTVBNTGdjNlhjYWFaUVpF?oc=5",
+      "tarih": "2026-12-21T23:27:00+03:00",
+      "kaynak": "Gazete Pencere",
+      "kategori": "Çevre / Gündem",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "haber",
+      "dil": "tr",
+      "eylem": null,
+      "etiketler": [
+        "Ekolojik İhlal"
+      ],
+      "haber_kategorisi": "",
+      "tarama_tarihi": "2026-12-24T12:55:31.863338+00:00",
       "_haber_kat": "Maden ve Enerji"
     },
     {
@@ -5806,6 +6252,25 @@
       "haber_kategorisi": "",
       "tarama_tarihi": "2026-12-17T21:36:06.153442+00:00",
       "_haber_kat": "Kategorisiz"
+    },
+    {
+      "id": "d0d735d5adca",
+      "baslik": "Isparta İl Tarım Ve Orman Müdürlüğünde Görev Değişimi - Ajans32.com",
+      "ozet": "Isparta İl Tarım Ve Orman Müdürlüğünde Görev Değişimi Ajans32.com",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOandSd0NQMlFPd0lpMmlWUjZyTGsxLVpXZlQwUlFqUE1fU2pscmdsbjR0TXFBMTBiREd4ckQtdWd6NkJmdmkya1RILUNmOUJOLXBGcS1fREJJTldiaTlZVXRPVTZEbDZ5VVdNX1lQUE5GdGFRcUt0S1RBak5VWnpNMVl0cUZxOXl3QktPWVlCOGhZUdIBogFBVV95cUxQcm5FNGZIVmNPN0FLZFJscWFjUW9JRUQxVTh4OUI1YnFzMDcyNGNUUUlzOHhXM21YakJ5ZFFDcEFFTVVhbEhTRkpMQktYanpETEVyT3BTX21nZ2pIb1AyeU8zc1E4LWxUU2ZpYnpOclh4RUljVnJQUG5QZEdUUEIwQW5uUk9JYjRRb19KT3lsZEl6ZjZNYUh6cmluS0hLMzVJQ3c?oc=5",
+      "tarih": "2026-12-18T00:12:44+03:00",
+      "kaynak": "Google News",
+      "kategori": "Yerel / Akdeniz",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "haber",
+      "dil": "tr",
+      "eylem": null,
+      "etiketler": [
+        "Çiftçi & Köylü Sorunları"
+      ],
+      "haber_kategorisi": "Orman ve Doğa",
+      "tarama_tarihi": "2026-12-24T12:55:31.876387+00:00",
+      "_haber_kat": "Orman ve Doğa"
     },
     {
       "id": "a12c03f700e5",
@@ -29138,6 +29603,23 @@
       "_haber_kat": "Maden ve Enerji"
     },
     {
+      "id": "e731e19d8066",
+      "baslik": "Soma'da maden göçüğü... Başaran Aksu: 'Bir cenazemiz var' - Cumhuriyet",
+      "ozet": "Soma'da maden göçüğü... Başaran Aksu: 'Bir cenazemiz var' Cumhuriyet",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQ0V5N3pWTXJHRmVmQXI2Zkc1aGxLbGFlM2VKRUNIMUtCYVlPVVB5NEVYakQ2d20za013QTRPMDEwdzRwLUREWTc1WnhFTDZLNmlfX3RWcnJoWWR0RjBfOEtLY1FCclFuTmR1cjF0TWNDTzdTTWwxYzBzMC1BT0lXdDk3UUpueEh4N0xkMHBhVTNJYzM3aDMxMkZMeXAtdw?oc=5",
+      "tarih": "2026-10-01T10:00:00+03:00",
+      "kaynak": "Google News",
+      "kategori": "Yerel / Ege",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "haber",
+      "dil": "tr",
+      "eylem": null,
+      "etiketler": [],
+      "haber_kategorisi": "Maden ve Enerji",
+      "tarama_tarihi": "2026-12-24T12:55:31.872262+00:00",
+      "_haber_kat": "Maden ve Enerji"
+    },
+    {
       "id": "6b7e61af72cf",
       "baslik": "Şırnak'ta petrol ve doğal gaz için belirli alanlar acele kamulaştırılacak - Ekonomim",
       "ozet": "Şırnak'ta petrol ve doğal gaz için belirli alanlar acele kamulaştırılacak Ekonomim",
@@ -33742,376 +34224,6 @@
       "haber_kategorisi": "Maden ve Enerji",
       "tarama_tarihi": "2026-12-09T19:35:50.195766+00:00",
       "_haber_kat": "İklim ve Afet"
-    },
-    {
-      "id": "2f4ffae4d251",
-      "baslik": "Muğla’da orman yangınına müdahale sürüyor - Muğla Yenigün",
-      "ozet": "Muğla’da orman yangınına müdahale sürüyor Muğla Yenigün",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBoU3NVYm1TRk9iazRmYm5DR1pmSW5JcHZBWFJLQi1jWVVHazk3dllSNkNIVWNTbjRWcUhPUGhSdHJaLS1RSkE0ZlRCblhCODVSSVlwbnRrZlVuVTJnRURILXJ2ZnR0eUluNko4TXR3Q09wWnlqSjRZS3JB?oc=5",
-      "tarih": "2026-08-21T10:00:00+03:00",
-      "kaynak": "Muğla Yenigün",
-      "kategori": "Yerel / Muğla",
-      "kaynak_turu": "rss",
-      "icerik_tipi": "haber",
-      "dil": "tr",
-      "eylem": null,
-      "etiketler": [
-        "Bitki Örtüsü & Habitatlar"
-      ],
-      "haber_kategorisi": "Orman ve Doğa",
-      "tarama_tarihi": "2026-12-04T20:02:33.397572+00:00",
-      "_haber_kat": "İklim ve Afet"
-    },
-    {
-      "id": "5018809a81e8",
-      "baslik": "Balıkesir’de orman yangını ikinci gününde: Havadan müdahale yeniden başladı - Yenigün Gazetesi",
-      "ozet": "Balıkesir’de orman yangını ikinci gününde: Havadan müdahale yeniden başladı Yenigün Gazetesi",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPT2JodDdfcURiSnZuMVVVN1Q5cTMwSzlKa0NWZXNlTTk0REZ6T2xIaFBINjFGS2p6LWUzWnF1UFZWUnRJV0dXTG1ZdnU1RDIyeWpyWEJUM21Ub0Q0cVJOZnpIT1ZOTDN5UGZmNE91LXVJbFNJNEczNWpndnhTQk02SFlCZmJidnlNWUtqYVRsVVpaLTlxNXkwa0t3amNfRGw3bUtvNzg4eXAtQm5KODhvZ21CLVFmUmlKM0x0RF9n?oc=5",
-      "tarih": "2026-08-20T10:00:00+03:00",
-      "kaynak": "Google News",
-      "kategori": "Orman / Maden",
-      "kaynak_turu": "rss",
-      "icerik_tipi": "haber",
-      "dil": "tr",
-      "eylem": null,
-      "etiketler": [
-        "Orman Alanı",
-        "Maden Ocağı",
-        "Bitki Örtüsü & Habitatlar"
-      ],
-      "haber_kategorisi": "Maden ve Enerji",
-      "tarama_tarihi": "2026-12-22T04:44:00.660875+00:00",
-      "_haber_kat": "İklim ve Afet"
-    },
-    {
-      "id": "24d76a2452d0",
-      "baslik": "Ruhsat ve ÇED'lerle talan: Doğa kendisine açılan savaşa isyan ediyor - mezopotamyaajansi44.com",
-      "ozet": "Ruhsat ve ÇED'lerle talan: Doğa kendisine açılan savaşa isyan ediyor mezopotamyaajansi44.com",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdXZEMXhNNnQwbEJxcGdseTFUcmg0NnVaT2w4TTRBckhPT09jbG9BSnoxRWZBUUZmdXY1QTBBeExzNUVNNFJFLTBhLXV0bW42SlVQcHhGOUtzeHpyMTFkNFlTaHd6MDdrYVNWVTQ0bzI1X19faks5U3pzVXdlTWRtTDZR?oc=5",
-      "tarih": "2026-08-20T02:13:15+03:00",
-      "kaynak": "Mezopotamya Ajansı",
-      "kategori": "Ekoloji",
-      "kaynak_turu": "rss",
-      "icerik_tipi": "haber",
-      "dil": "tr",
-      "eylem": null,
-      "etiketler": [
-        "Ekolojik İhlal"
-      ],
-      "haber_kategorisi": "",
-      "tarama_tarihi": "2026-12-06T14:50:08.440867+00:00",
-      "_haber_kat": "Maden ve Enerji"
-    },
-    {
-      "id": "cc2a5b46c9a0",
-      "baslik": "Ateşkes yine ihlal edildi: İsrail’den Lübnan’a peş peşe saldırılar - Cumhuriyet",
-      "ozet": "Ateşkes yine ihlal edildi: İsrail’den Lübnan’a peş peşe saldırılar Cumhuriyet",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaUYzVm9ybEtVMEZKemFQY3ZnWGZXMXFZUHh4RUZXUW9ZVm1ad0ZBRVRZeHp2TnZRZ2ZOYWtvZkF1aS1RNVhHOEZtSk5Vazl6alZoSXZ2eXhxREVmbHF6Z1EtUG8zcGhCeXV4VmJXOFpVdlVUX2dXMlBLR2g1VkxFYUtMOTlhdS1tbnR2dkRYbDBIM0lqUkd5REViRU1tbkREWlAxbXh3SWljUzZ1bVE?oc=5",
-      "tarih": "2026-08-19T10:00:00+03:00",
-      "kaynak": "Google News",
-      "kategori": "Yerel / Antalya",
-      "kaynak_turu": "rss",
-      "icerik_tipi": "haber",
-      "dil": "tr",
-      "eylem": null,
-      "etiketler": [],
-      "haber_kategorisi": "",
-      "tarama_tarihi": "2026-12-14T02:50:53.501088+00:00",
-      "_haber_kat": "Kategorisiz"
-    },
-    {
-      "id": "be0dd4d1bf98",
-      "baslik": "Pamuk Şekere Dönen Tuz Gölü'ne Ziyaretçi Akını: \"850 Kilometre Yol Geldik\" - Akdeniz Gerçek",
-      "ozet": "Pamuk Şekere Dönen Tuz Gölü'ne Ziyaretçi Akını: \"850 Kilometre Yol Geldik\" Akdeniz Gerçek",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaktydG5QNU1yZkJuQ3R6V1ozSm5FakZZZVVWVE1kMEQxc1V1aTZ3T0NoekY1M1ZnMnF5c0F4VElmVUxBY2dDRTVLSlFhVG82RDI1Vkp3T3hCWDlSd01zVTZsN2dLWUFWVXRZbzIxQ1IzOUhFN0lNcHFLQ2NESU1fREZkU3NwejZ5d3FDUUVDOXpTTjZTR2I5cTczX1gzY1JFdUNDOVppb2xvTHVHWFNPWTFnLXRNUWM?oc=5",
-      "tarih": "2026-08-19T10:00:00+03:00",
-      "kaynak": "Google News",
-      "kategori": "Yerel / İç Anadolu",
-      "kaynak_turu": "rss",
-      "icerik_tipi": "haber",
-      "dil": "tr",
-      "eylem": null,
-      "etiketler": [],
-      "haber_kategorisi": "Su ve Kıyı",
-      "tarama_tarihi": "2026-12-12T12:50:24.897901+00:00",
-      "_haber_kat": "Kategorisiz"
-    },
-    {
-      "id": "439c9ed0316c",
-      "baslik": "Sındırgı’daki yangın Kütahya’ya doğru ilerliyor...Hummalı müdahale sürüyor İhlas Haber Ajansı - İhlas Haber Ajansı",
-      "ozet": "Sındırgı’daki yangın Kütahya’ya doğru ilerliyor...Hummalı müdahale sürüyor İhlas Haber Ajansı İhlas Haber Ajansı",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcW9ZODlKbkRXcTBycVlPZFdCUzEzbkJNVnRwd0hHRkdvYzJseDJic2o2eUtCMlBCdmgtTE05V0dKU2RKbVJ3U0FEdmUxVmpob3JwbnpYbnFURFlMSVUtTXExdGotRHVOZy1TalJTcWlxTGZ6QlQzdVRHLUxMTW9nRUJ1Y241bWRXc0tSMURsdmZTcURKZG0tdHhWOTFEcWNBOXdHdU5TTzlsX3RsVVR1OHJjTXBvNTdoUE9aNTZPWQ?oc=5",
-      "tarih": "2026-08-19T10:00:00+03:00",
-      "kaynak": "Google News",
-      "kategori": "Orman / Maden",
-      "kaynak_turu": "rss",
-      "icerik_tipi": "haber",
-      "dil": "tr",
-      "eylem": null,
-      "etiketler": [
-        "Orman Alanı",
-        "Maden Ocağı"
-      ],
-      "haber_kategorisi": "Maden ve Enerji",
-      "tarama_tarihi": "2026-12-07T17:47:51.536318+00:00",
-      "_haber_kat": "İklim ve Afet"
-    },
-    {
-      "id": "3ddb1a51c760",
-      "baslik": "SON DAKİKA... Balıkesir’de korkutan orman yangını! Kamyondaki alevler çalılara sıçradı: Ekiplerin havadan ve karadan müdahalesi sürüyor! - Sabah",
-      "ozet": "SON DAKİKA... Balıkesir’de korkutan orman yangını! Kamyondaki alevler çalılara sıçradı: Ekiplerin havadan ve karadan müdahalesi sürüyor! Sabah",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPQ2Z4MFJZbTBhcURuVmFOVE41UUtZSE1DQlJsWkl5c0pRMTVoWXh4NWE5LWI5b21yQ0hiM1dYY2tSZUVHMENLbmM3UEE0UFNBbEI2VHhCcmpwcFdJYkJRemZwQWg1ZE5abGFRVVlCLXVqcENJOHpjWXE1WDBBQTgtREpiRG96Qnc4cDJuQUdsVnpMazJjVFFuTnM2Tkd4OGhBQUU5R0YtM0x2SldPNVBFbGRWUzNfUFRwZkVlVU0welJ4bE5CSFlXeFhiR3pYdjBGUEVGNERFdlFXNFBFTmYzT2FqYWxTNFJxOFJqcUFWY0RrcEM3bm51QVJKZXHSAf8BQVVfeXFMTlNQSHp6aEJ6UVhKWUFCTUU0UEhXSWVSd2FvMjNQb0ZxNUtHZG42c3pGTVN0bEJHSjNPd0tsODRTNVNOS2Rlc3U4U0o0NGRmdnFwcndCc1NxWklRSG45ZVNQRHlIa01GZ3llQkhpS3QwTjUtTDh6YWdpbjhGNXRFaDg0QWFPRDZQUzZabVlwalFqUm1zVjJybWNmS0c3V1p2MnhaYUoyRGtmdG82WjdXTlhZRTRnYWxuWXBQMGdMYlFhVXU2dHR3bnpoMkgzMG5qRURzY1dhZ2FsVnhubEU4Nzc4UXFQQ3U0SUpNTUEzZTVPUFIwSXdsUmhraFNISEpj?oc=5",
-      "tarih": "2026-08-19T10:00:00+03:00",
-      "kaynak": "Google News",
-      "kategori": "Orman / Maden",
-      "kaynak_turu": "rss",
-      "icerik_tipi": "haber",
-      "dil": "tr",
-      "eylem": null,
-      "etiketler": [
-        "Orman Alanı",
-        "Maden Ocağı",
-        "Bitki Örtüsü & Habitatlar"
-      ],
-      "haber_kategorisi": "Maden ve Enerji",
-      "tarama_tarihi": "2026-12-02T09:41:12.172941+00:00",
-      "_haber_kat": "İklim ve Afet"
-    },
-    {
-      "id": "ba8967731c92",
-      "baslik": "Bursa’da zabıtadan kaldırım işgali ve çevre kirliliği denetimi İhlas Haber Ajansı - iha.com.tr",
-      "ozet": "Bursa’da zabıtadan kaldırım işgali ve çevre kirliliği denetimi İhlas Haber Ajansı iha.com.tr",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQei0tSWt0Zy1KS3dGZFNRcVg1M2NmTHJiUEVtQWVMZHBpNFF5N2djSGRVOEFVRXhrdV9lZHViTmpxN2k5TW13U1pHUEdORTQ1RzZTT1ZHQlNCVXI0TXhKRFpWSWd2V25aazVXdGJaU2RibFhhd25UWWRwekF3aWphQVR3NmlaZUR6OUJRencxREdJOG5TYVkxNEhPa0xzcEV5TlpOTXZGRkZYOUNWNzRr?oc=5",
-      "tarih": "2026-08-18T10:00:00+03:00",
-      "kaynak": "Google News",
-      "kategori": "Yerel / Marmara",
-      "kaynak_turu": "rss",
-      "icerik_tipi": "haber",
-      "dil": "tr",
-      "eylem": null,
-      "etiketler": [],
-      "haber_kategorisi": "",
-      "tarama_tarihi": "2026-12-21T13:46:18.966369+00:00",
-      "_haber_kat": "Kategorisiz"
-    },
-    {
-      "id": "30f5c7fe9f93",
-      "baslik": "Ege’de Milli Park adımı Komşu’yu salladı - Hürriyet",
-      "ozet": "Ege’de Milli Park adımı Komşu’yu salladı Hürriyet",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTFlHd3hUNzUwZkQyWlBqS2xHUndnc0hIcWt1VG10RTgtMEloTmdlN2Vqdi1aT2ZfQ3pkelBCMlBRZzlUdVh3RHEta1JfdndENm5LSEs3ck9ZVFc2WnFfdFdnazZaZHUzM1BNRGppYjlvNEFmaFJxY2d5UXFjS1U2M0hYVjJxQ1RL?oc=5",
-      "tarih": "2026-08-18T10:00:00+03:00",
-      "kaynak": "Google News",
-      "kategori": "Yerel / Antalya",
-      "kaynak_turu": "rss",
-      "icerik_tipi": "haber",
-      "dil": "tr",
-      "eylem": null,
-      "etiketler": [],
-      "haber_kategorisi": "Orman ve Doğa",
-      "tarama_tarihi": "2026-12-02T09:41:12.179565+00:00",
-      "_haber_kat": "Orman ve Doğa"
-    },
-    {
-      "id": "e855defdbac3",
-      "baslik": "Şeker kotasını ihlal edenler hakkında soruşturma: 47 kişi ifadeye çağrıldı - Yeni Şafak",
-      "ozet": "Şeker kotasını ihlal edenler hakkında soruşturma: 47 kişi ifadeye çağrıldı Yeni Şafak",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQjVPM1FGUElaTTNLM2N0SjgxUWtQaERqN3BRM2JJUlZpVEltMTYxTzk0TWVrYUhobVVVN2FWRW0yS25pNUpVeVRiejNhbmE5MERNb3VEekp0RVo0TzVOVE9NMXNuX0JUcTdlY2IxN09XeVNybzdFOFgtT0VTMkViN1VzMHBmenJTV1dUMC1xcFF1R01vZ0JDRVJScGQxMXVua1FjMzlDZnBSMXc3emtBb2w4UEs?oc=5",
-      "tarih": "2026-08-18T10:00:00+03:00",
-      "kaynak": "Google News",
-      "kategori": "Yerel / İstanbul",
-      "kaynak_turu": "rss",
-      "icerik_tipi": "haber",
-      "dil": "tr",
-      "eylem": null,
-      "etiketler": [],
-      "haber_kategorisi": "",
-      "tarama_tarihi": "2026-12-02T09:41:12.181713+00:00",
-      "_haber_kat": "Kategorisiz"
-    },
-    {
-      "id": "c022a4759294",
-      "baslik": "İnegöl Belediyesi zabıta ekiplerinden kaldırım işgali ve çevre kirliliği denetimi - DHA | Demirören Haber Ajansı",
-      "ozet": "İnegöl Belediyesi zabıta ekiplerinden kaldırım işgali ve çevre kirliliği denetimi DHA | Demirören Haber Ajansı",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSkpzam1XNmhoV1NJXzl2TWhEYjR1N21KdjlKdWtReTlQclRvUWNuRVc2X2VfbGlLQzBYNG1SQWpiS3NYWVV3V3k0WFB5aDRaSlh3ZldPelN6aHgydTVJN1VNVW1jSVl6Vnh5TXBIRXM5ZGJ0YzJjX2w1am5rUlpJVk1kWDNmV0NBQnhnendVU29xTW9uYy1fd3NKREFhQjVxNTZBV3pwdmc?oc=5",
-      "tarih": "2026-08-18T10:00:00+03:00",
-      "kaynak": "Google News",
-      "kategori": "Yerel / Marmara",
-      "kaynak_turu": "rss",
-      "icerik_tipi": "haber",
-      "dil": "tr",
-      "eylem": null,
-      "etiketler": [],
-      "haber_kategorisi": "Su ve Kıyı",
-      "tarama_tarihi": "2026-12-02T09:41:12.183146+00:00",
-      "_haber_kat": "Kategorisiz"
-    },
-    {
-      "id": "5247ca92e4d3",
-      "baslik": "ODTÜ Mezunları Derneği: Doğaya ve yaşama saygı duymayan anlayışı kabul etmiyoruz - Gazete Pencere",
-      "ozet": "ODTÜ Mezunları Derneği: Doğaya ve yaşama saygı duymayan anlayışı kabul etmiyoruz Gazete Pencere",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZ1RlWmJqa3g2b1BPNV9qdVloaW5rdFN5UV9PMl9SU1ZwVTZqRVVEeFZ5RHliVVM3Wlcyc1g3cmsxbmI3Z29WdHZleDRPSUtLOU9DNmJxS0VOYXN5QndDRlJxaTF3RGdudkFNM0Vid0FQV0IwS0R5cmVKM3R2Q1NET0kyMFgtZGdWV3dsemJlZTlKWmJhRWdnczJBa0Jha2tyWW5JNk0xMHFxSnlQY2E5bTh4NkZ4bkktVnVlM2JkTmF0QQ?oc=5",
-      "tarih": "2026-08-17T10:00:00+03:00",
-      "kaynak": "Gazete Pencere",
-      "kategori": "Çevre / Gündem",
-      "kaynak_turu": "rss",
-      "icerik_tipi": "haber",
-      "dil": "tr",
-      "eylem": null,
-      "etiketler": [
-        "Ekolojik İhlal",
-        "Yaban Hayatı İzleme"
-      ],
-      "haber_kategorisi": "Yaban Hayatı",
-      "tarama_tarihi": "2026-12-06T14:50:08.429953+00:00",
-      "_haber_kat": "Yaban Hayatı"
-    },
-    {
-      "id": "836b60239312",
-      "baslik": "Belçika ve Yunanistan'da orman yangını - Anadolu Ajansı",
-      "ozet": "Belçika ve Yunanistan'da orman yangını Anadolu Ajansı",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWTBYTWtSVEs3S3REM0htbzh6Rm0yd3JDYUhOeUNPa1ZTcUJGN0x1dWY1d1NiTGdIcjVadmVUWVdYZmlUN0NCamp1eURjYThPNHJGM1R0d2pEeVdyLW1QVXBoeGVrOFBneUlOMnh6bDlTRnFVdTRCUUZiWjl6SmF6QnhR?oc=5",
-      "tarih": "2026-08-17T10:00:00+03:00",
-      "kaynak": "Google News",
-      "kategori": "Orman / Maden",
-      "kaynak_turu": "rss",
-      "icerik_tipi": "haber",
-      "dil": "tr",
-      "eylem": null,
-      "etiketler": [
-        "Orman Alanı",
-        "Maden Ocağı",
-        "Bitki Örtüsü & Habitatlar"
-      ],
-      "haber_kategorisi": "Maden ve Enerji",
-      "tarama_tarihi": "2026-12-02T09:41:12.173002+00:00",
-      "_haber_kat": "İklim ve Afet"
-    },
-    {
-      "id": "c2e163c595fc",
-      "baslik": "Marmaris’te çevreci grubun üyesinden büyük skandal: Sahil Güvenlik ortaya çıkardı - Halk TV",
-      "ozet": "Marmaris’te çevreci grubun üyesinden büyük skandal: Sahil Güvenlik ortaya çıkardı Halk TV",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQT1BraGRydmJRS0tkQWFYdExybHcwRkp5clk0eVBNVF95MnAwNjhNdWxyem1EYUVQRWtTcVJCTGl2U3d5c3pVMFJvMVBHekc3eDNNbXVEcnVFSzY4eXJEWlJnWHhHR2psNlBaYVQ1MUkzRFVTcldSZ28yeVJ6ZTl3YjdKTVEyZGZrUU5qUnFjNUtCYlB1eDgyb2x1Y0NhNk9DTjVSMlE2MmNvYlY0c0pLbWZqRkdWbTJ3Tmc?oc=5",
-      "tarih": "2026-08-16T10:00:00+03:00",
-      "kaynak": "Google News",
-      "kategori": "Çevre İhlali",
-      "kaynak_turu": "rss",
-      "icerik_tipi": "haber",
-      "dil": "tr",
-      "eylem": null,
-      "etiketler": [
-        "Ekolojik İhlal"
-      ],
-      "haber_kategorisi": "",
-      "tarama_tarihi": "2026-12-15T17:34:28.119763+00:00",
-      "_haber_kat": "Maden ve Enerji"
-    },
-    {
-      "id": "a0d371c86a95",
-      "baslik": "Muğla'da orman yangını ikinci gününde kontrol altında - DHA | Demirören Haber Ajansı",
-      "ozet": "Muğla'da orman yangını ikinci gününde kontrol altında DHA | Demirören Haber Ajansı",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNS0ljQWpPWFNSaC12VnFsX0o5MHhRekZNWWI0Y0dtUDhXbGJZS2ROTzB4d1dwSnBqQW9QdENmeWVSWVZmSU1Yd2Y0NEhwejFHLVZJLWd3bkJsR3I3djBMVmFiMHVVSmJSWW5odTBzQjNwRXJOdWF6WDNzR0ZQNFZkeFkzNUd4YWlFcmx0dkpTMjFaa2Z3?oc=5",
-      "tarih": "2026-08-16T10:00:00+03:00",
-      "kaynak": "Google News",
-      "kategori": "Orman / Maden",
-      "kaynak_turu": "rss",
-      "icerik_tipi": "haber",
-      "dil": "tr",
-      "eylem": null,
-      "etiketler": [
-        "Orman Alanı",
-        "Maden Ocağı",
-        "Bitki Örtüsü & Habitatlar"
-      ],
-      "haber_kategorisi": "Maden ve Enerji",
-      "tarama_tarihi": "2026-12-08T17:23:15.889290+00:00",
-      "_haber_kat": "İklim ve Afet"
-    },
-    {
-      "id": "fc7e1d9c61d3",
-      "baslik": "Marmaris’teki yangında son durum! Yangının enerjisi düşürüldü - Muğla Yenigün",
-      "ozet": "Marmaris’teki yangında son durum! Yangının enerjisi düşürüldü Muğla Yenigün",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZ2c5MnJBTl9DZzlCYmt0cDF4MWp6MG83NVBKTHg1dzRxNktBMExuaGQxcjgxaXRNX1d0SGhSQXM4Z0FMQVZvVlVhaTFEbXU0MWIwTjRVMTFjUDNjRkNUNFNieTVpYUN5WG12MGwtQUktVzJyRHRMcmxiN1kyRE90QWVRbVhRM056SUZVMkE3ZEV6amc?oc=5",
-      "tarih": "2026-08-16T10:00:00+03:00",
-      "kaynak": "Muğla Yenigün",
-      "kategori": "Yerel / Muğla",
-      "kaynak_turu": "rss",
-      "icerik_tipi": "haber",
-      "dil": "tr",
-      "eylem": null,
-      "etiketler": [],
-      "haber_kategorisi": "İklim ve Afet",
-      "tarama_tarihi": "2026-12-02T09:41:12.178869+00:00",
-      "_haber_kat": "İklim ve Afet"
-    },
-    {
-      "id": "8931909b337f",
-      "baslik": "Antalya Kemer’de orman yangını! Çıralı’da alevlere havadan ve karadan müdahale - Haberton",
-      "ozet": "Antalya Kemer’de orman yangını! Çıralı’da alevlere havadan ve karadan müdahale Haberton",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNUVvd3JQY2xVazhIb0YxVjFfLTRGeFNHdk1SMzhsLXVKUlBuVjczNjJ6dnlSVjIyeEdqTmJueUo2Q1hCVzdmZzRhdG5BTWlPNzhfc0xteWQ0c3daNVNNNlZKbmZyYU9feDI4ZVhPTDZBdFlqUnpYYV83X196NWdmNEEzanpDaDJvazdCendSenVJR284RGJXaHNyTzVNQQ?oc=5",
-      "tarih": "2026-08-15T10:00:00+03:00",
-      "kaynak": "Google News",
-      "kategori": "Yerel / Antalya",
-      "kaynak_turu": "rss",
-      "icerik_tipi": "haber",
-      "dil": "tr",
-      "eylem": null,
-      "etiketler": [
-        "Bitki Örtüsü & Habitatlar"
-      ],
-      "haber_kategorisi": "Orman ve Doğa",
-      "tarama_tarihi": "2026-12-15T17:34:28.125833+00:00",
-      "_haber_kat": "İklim ve Afet"
-    },
-    {
-      "id": "4e987dbd7031",
-      "baslik": "Konya sınırlarında gün batımı şöleni! Tuz Gölü görüntüsüyle büyüledi - Haber Dairesi",
-      "ozet": "Konya sınırlarında gün batımı şöleni! Tuz Gölü görüntüsüyle büyüledi Haber Dairesi",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRlNPTVpWSnhNODUzM21tVFNMNmZLdkxxaUNMWHNfeG9Ic1ZKNzlBM2w1NTcxTHZNV3Z2MnpBNEQ2MGJSaEpTSU1rTktVUVJ6WEpNWWF4V1M5MG5NZU1KYTNnbkRaeWVoSlNqMTFKTnB4UFktUHBlRjJBSkV5WkxaTXpBLW5yQTcyLW5HMExRVU00TEkzX19ESFVGU1BMUG93czNKVG4wQWtIUQ?oc=5",
-      "tarih": "2026-08-15T10:00:00+03:00",
-      "kaynak": "Google News",
-      "kategori": "Yerel / İç Anadolu",
-      "kaynak_turu": "rss",
-      "icerik_tipi": "haber",
-      "dil": "tr",
-      "eylem": null,
-      "etiketler": [],
-      "haber_kategorisi": "Su ve Kıyı",
-      "tarama_tarihi": "2026-12-15T17:34:28.129293+00:00",
-      "_haber_kat": "Kategorisiz"
-    },
-    {
-      "id": "7d30d471a3c6",
-      "baslik": "Marmaris’teki yangında hava müdahalesi başladı - Muğla Yenigün",
-      "ozet": "Marmaris’teki yangında hava müdahalesi başladı Muğla Yenigün",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSE9KLVRLYmxxUEU1Q0pBWjlNeEUwZG5KZzdiMXYwNHA2aldUQ0xQWkYtWElhQWxNTjdEQ1d3aU1HdzlyQ21iRmF5bHQycVVxRTFfNmo4OXRNdmdSb1NzR0loNFJSSEhmbkw4b09CYmxhMUVyUmtSVmQxcHhDUTV0TA?oc=5",
-      "tarih": "2026-08-15T10:00:00+03:00",
-      "kaynak": "Muğla Yenigün",
-      "kategori": "Yerel / Muğla",
-      "kaynak_turu": "rss",
-      "icerik_tipi": "haber",
-      "dil": "tr",
-      "eylem": null,
-      "etiketler": [],
-      "haber_kategorisi": "İklim ve Afet",
-      "tarama_tarihi": "2026-12-02T09:41:12.178850+00:00",
-      "_haber_kat": "İklim ve Afet"
-    },
-    {
-      "id": "82be2d683808",
-      "baslik": "Tuz Gölü, gün batımındaki doğal güzelliğiyle etkiledi - KONYA OLAY",
-      "ozet": "Tuz Gölü, gün batımındaki doğal güzelliğiyle etkiledi KONYA OLAY",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORmxQNHg3bDc1UkhubTRXMHB5R1ZyMXltVnpySmtxTE5hYlFGUHNjRks2RDNBSG56RTVpSVQxUUxjenZSbmdFc2ExT3BBSXRTM1czUXU4bmNtWlU5NlozZEpyZ19YQ1BySXpSc2VIRkZmdDZ5ZlF5S3FEYWNCRGtzSDlCc1VHbmV3SEJXUG1B0gGbAUFVX3lxTE85V0xrV2ZZSmhXNVhuWURGOE4xTHBNRXR0UGR6Ym0zRmlNTnNWM2szZDFqbktTbmhMcEtKR1J6RDdFcEc0S29MaThCdm1vSGp6bzRvMWQtVUtUX1NfcXBQanMtaEZzZ1FaQnlrbUs4Mm8walRyUWJhbGdJcW5nazZpTG9tUG44Z2U1VkZaUEFlYTFoVzlEX0VuMDRj?oc=5",
-      "tarih": "2026-08-15T10:00:00+03:00",
-      "kaynak": "Google News",
-      "kategori": "Yerel / İç Anadolu",
-      "kaynak_turu": "rss",
-      "icerik_tipi": "haber",
-      "dil": "tr",
-      "eylem": null,
-      "etiketler": [],
-      "haber_kategorisi": "Su ve Kıyı",
-      "tarama_tarihi": "2026-12-02T09:41:12.184263+00:00",
-      "_haber_kat": "Kategorisiz"
     }
   ],
   "raporlar": [
@@ -52329,6 +52441,60 @@
   ],
   "makaleler": [
     {
+      "id": "e8312ba7302d",
+      "baslik": "Kanser vakalarının en yüksek olduğu ile bir proje daha: Germencik’te incir bahçelerinde yeni jeotermal kuyusu açılıyor - Evrensel",
+      "ozet": "Kanser vakalarının en yüksek olduğu ile bir proje daha: Germencik’te incir bahçelerinde yeni jeotermal kuyusu açılıyor Evrensel",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQd21xWUtFcFRxN0VnTmdvQmRlWnFwTl9fN0xpb09BZmxQQ0h1TVZybEVVY1JVSmV2TUgzTXM5QU5ZblR0VlVpSkJ3ZVh4c0YxcERWYmxpc2hSZzduVVRfXzZUd1R1WWpiN2RBRkhqT3Z6YW8zSXQybXZDQUpQNjRqa083UlBRSUlLZ3BUMFA1TlZMSXRQRW9QczdlLVBqNnJjajlpa1hzZkVmTEd5Ty11M3VQcG13R1RNZk5pcnZuNkkyeno5T0V3WUNUZ1RsOElnaG9JMkRWMEFDRlZhQVJUc3VyNmhlTDdsUF9tRA?oc=5",
+      "tarih": "2026-12-24T13:04:00+03:00",
+      "kaynak": "Özer Akdemir (Evrensel)",
+      "kategori": "Bireysel Yazı",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "kose",
+      "dil": "tr",
+      "eylem": null,
+      "etiketler": [
+        "Köşe & Yorum"
+      ],
+      "haber_kategorisi": "İklim ve Afet",
+      "tarama_tarihi": "2026-12-24T12:55:31.890461+00:00"
+    },
+    {
+      "id": "2e2339ebb2a2",
+      "baslik": "Kızılcahamam'da 6 bin 466 hektarlık alan endüstri bölgesi ilan edildi: Ankara'nın su havzası ve ormanları için endişe büyüyor - Evrensel",
+      "ozet": "Kızılcahamam'da 6 bin 466 hektarlık alan endüstri bölgesi ilan edildi: Ankara'nın su havzası ve ormanları için endişe büyüyor Evrensel",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOQXNaRmxza0Z6NTg2RGZMem81WW5NcEdTM2t2MGdpOWpmRlUzY3VNaTNlVmhWalB5UEJxWEdVVGNZV2p3STRmdk5iUmhkVDU4enZNUlp6NU1wZl9kdmJhUWtGc1UzQVFVSTlrZU9rMmZuVVNETTZ4UDJncHlPYjMtbENjTWVJYVpjSnZBWjdOV0ZzV2txUVlDT0laUHNsam1wSmpWZ3hsWGZzRnNlOUtWaHl6VHJuaHNLUnNRNm9aQUJkNnVGbWRMZWZUdHpRMkh0aTBwa2VydGsxbWdDenlRSk5TaGFFVDZESzdRQVN6VGxYLVdoU3c?oc=5",
+      "tarih": "2026-12-24T11:40:00+03:00",
+      "kaynak": "Özer Akdemir (Evrensel)",
+      "kategori": "Bireysel Yazı",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "kose",
+      "dil": "tr",
+      "eylem": null,
+      "etiketler": [
+        "Köşe & Yorum"
+      ],
+      "haber_kategorisi": "İklim ve Afet",
+      "tarama_tarihi": "2026-12-24T12:55:31.890549+00:00"
+    },
+    {
+      "id": "23a60470e8b5",
+      "baslik": "COP Sürecinde Şehirlerin Rolü",
+      "ozet": "Yerel yönetimler olarak iklim eylemine dahil edilmekteki ısrarlarının, COP sisteminin daha iyi çalışmasını istemelerinden kaynaklandığını belirten C40 Şehirler Savunuculuk Genel Müdürü Caterina Sarfatti, çok taraflılığın önemine ve bu noktada belediye başkanlarının konumuna dikkat çekti. Şehirlerin,",
+      "url": "https://www.ekoiq.com/cop-surecinde-sehirlerin-rolu/",
+      "tarih": "2026-12-24T11:28:15+03:00",
+      "kaynak": "ekoIQ",
+      "kategori": "Analiz",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "rapor",
+      "dil": "tr",
+      "eylem": "Direniş & Eylem",
+      "etiketler": [
+        "Rapor & Analiz"
+      ],
+      "haber_kategorisi": "Direniş ve Eylemler",
+      "tarama_tarihi": "2026-12-24T12:55:31.894283+00:00"
+    },
+    {
       "id": "d223e9d91d98",
       "baslik": "HEMA maden katliamında ön bilirkişi raporu: Sensörler bir aydır alarm veriyormuş, maliyet uğruna önlem alınmamış - Evrensel",
       "ozet": "HEMA maden katliamında ön bilirkişi raporu: Sensörler bir aydır alarm veriyormuş, maliyet uğruna önlem alınmamış Evrensel",
@@ -54097,6 +54263,24 @@
       ],
       "haber_kategorisi": "Hukuki Süreçler",
       "tarama_tarihi": "2026-12-05T14:58:28.742792+00:00"
+    },
+    {
+      "id": "1b7a7c02fce5",
+      "baslik": "Türkiye’den çevre için tarihi karar - Güncel Gündem Haberleri - DHA | Demirören Haber Ajansı",
+      "ozet": "Türkiye’den çevre için tarihi karar - Güncel Gündem Haberleri DHA | Demirören Haber Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1LTDJLcFFWRW0zc0ZMQnNNTGN6NGpmaDJVYVh1X2hraWVZaHhzZjhEeV9ObEJNS1E4SnpBeW1tNHluc3BIQnFCU3FsUy03YXcwa0daekxIRGlqVG81MHY2WHJBUlNpQmRES1o3SU5IVjFZVjJIX1hUR0JLUUs?oc=5",
+      "tarih": "2026-12-05T11:00:00+03:00",
+      "kaynak": "Google News",
+      "kategori": "Resmi Açıklama",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "kose",
+      "dil": "tr",
+      "eylem": "Hukuk & Dava",
+      "etiketler": [
+        "Köşe & Yorum"
+      ],
+      "haber_kategorisi": "Hukuki Süreçler",
+      "tarama_tarihi": "2026-12-24T12:55:31.889836+00:00"
     },
     {
       "id": "3d63a75da5cf",
@@ -70496,81 +70680,99 @@
       ],
       "haber_kategorisi": "",
       "tarama_tarihi": "2026-08-09T12:25:55.823586+00:00"
-    },
-    {
-      "id": "d05c4073aa9a",
-      "baslik": "YENİ Yol'dan belediyelere yönelik soruşturmalar için Meclis araştırması çağrısı - Cumhuriyet",
-      "ozet": "YENİ Yol'dan belediyelere yönelik soruşturmalar için Meclis araştırması çağrısı Cumhuriyet",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWGFMdVhneVpnQ2hCUGlpaGhWcVEwdV9QZi1vSWNRdDk3VVZsVFBwM2lFZm1OM29NaHlpekxIVFRiQm1CbTBuVk5WUlliUmd5TmZjYmxTMzlZXzF1Q1pDMTdTVnVHdFdHMlV5SmowRXk1Qkl6VWJnRVhRWW52enhvbENCdkpWUEZJa3ZqQ2pDQ1FiRXRpeDF4MkdOeFdPMk9rbEtzTGVSOEdkYXNJanZHalB1X2tmLUpndWxRTHhNR3hZZ2M?oc=5",
-      "tarih": "2026-08-04T18:36:00+03:00",
-      "kaynak": "Murat Ağırel (Cumhuriyet)",
-      "kategori": "Köşe Yazısı",
-      "kaynak_turu": "rss",
-      "icerik_tipi": "rapor",
-      "dil": "tr",
-      "eylem": null,
-      "etiketler": [
-        "Rapor & Analiz"
-      ],
-      "haber_kategorisi": "",
-      "tarama_tarihi": "2026-08-06T23:48:52.449497+00:00"
-    },
-    {
-      "id": "dd09539bf5f8",
-      "baslik": "Mehmet Ali Kulat'tan iddialara yanıt geldi: Deniz Zeyrek'in iddiasını kabul etti, Yargıtay üyesini hatırlamadı! - Cumhuriyet",
-      "ozet": "Mehmet Ali Kulat'tan iddialara yanıt geldi: Deniz Zeyrek'in iddiasını kabul etti, Yargıtay üyesini hatırlamadı! Cumhuriyet",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQTEZGUTFfZEZIYVlYTVkyZGZ6SFhwOURzQTRLbDJrNjFSLVdOSmRadTZxUlRWZGxJVm82R2pzWTQyR2xqVjZwTGgwZ25VTFdGZmZYcC01V3RPN2JZNmJtRzV2NnhRWVg5YzluZ3pFVDZNcG9Nc0JET04wRlhtWW8xOUc2SUpfT2ZKb241bnZMQnRyekE5UjBLeXlWSjR2RmoxN2hYVklZdXBiVU1UQzd2V2hxOXp2bFZTbEdxcXpiUVU2QVVIR0JXSmo3SmppUGJweTVtMXlUM0RTSmo4MkJIVllPLV9NSWlYUFE?oc=5",
-      "tarih": "2026-08-04T15:54:00+03:00",
-      "kaynak": "Murat Ağırel (Cumhuriyet)",
-      "kategori": "Köşe Yazısı",
-      "kaynak_turu": "rss",
-      "icerik_tipi": "kose",
-      "dil": "tr",
-      "eylem": "Hukuk & Dava",
-      "etiketler": [
-        "Köşe & Yorum"
-      ],
-      "haber_kategorisi": "Hukuki Süreçler",
-      "tarama_tarihi": "2026-08-07T12:40:08.574205+00:00"
-    },
-    {
-      "id": "009bd3797a07",
-      "baslik": "TFF resmen duyurdu: Dünyaca ünlü hakem MHK'de göreve başladı - Cumhuriyet",
-      "ozet": "TFF resmen duyurdu: Dünyaca ünlü hakem MHK'de göreve başladı Cumhuriyet",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYVJMSjZuaDBRZU82TVBrTlZ0amFabzFaVFpoRlJfc056ZkxpeE5VX3huUW9sRHJOejhjOU9NN1RhMFpzU3cyNmQyZnpaNHdXenprbjA2eTdwRmpCSFcwMHE5LUpGRmRKM3pCOGg1MUVSVVU3a3Vzc1VBUDJYUU9GSFE3akdFU0gwZ2R3TldNZjJQek9LTWpnSTlycVpYeG9BbVFIbg?oc=5",
-      "tarih": "2026-08-04T14:43:00+03:00",
-      "kaynak": "Murat Ağırel (Cumhuriyet)",
-      "kategori": "Köşe Yazısı",
-      "kaynak_turu": "rss",
-      "icerik_tipi": "kose",
-      "dil": "tr",
-      "eylem": null,
-      "etiketler": [
-        "Köşe & Yorum"
-      ],
-      "haber_kategorisi": "",
-      "tarama_tarihi": "2026-08-08T00:46:26.956043+00:00"
-    },
-    {
-      "id": "1fb718b3e80e",
-      "baslik": "Alevlerin arasında 80 yıllık tehlike: Fransa'daki yangında İkinci Dünya Savaşı mühimmatları patladı - Evrensel.net",
-      "ozet": "Alevlerin arasında 80 yıllık tehlike: Fransa'daki yangında İkinci Dünya Savaşı mühimmatları patladı Evrensel.net",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOby1hYTY0ZEZUTTljcDlJZkJJU3lOVm8xYmNNOHhyU1ZKSHRJM3dXczd4Qm9hUkxaNmI2aHl2RnQzNUJkcUdwUnFPaDN0UzdtZ1htQWFsWHNVZDNRUk5QcEJpRjJMTDVOSnZzVndxUlJTMnJCWUhjS1Z4eVdJTkhEdHNWXzU4YWcwa042YkdJQ2JmU1pYby1PWmg0Vlo0M29rWEpYcU9Ta0VQUU5kMmplZVpudEdZckR3NDAza0hSSTFHVnhVY3ZHeU10MlRFUV9fRUE?oc=5",
-      "tarih": "2026-08-04T11:51:00+03:00",
-      "kaynak": "Özer Akdemir (Evrensel)",
-      "kategori": "Bireysel Yazı",
-      "kaynak_turu": "rss",
-      "icerik_tipi": "kose",
-      "dil": "tr",
-      "eylem": null,
-      "etiketler": [
-        "Köşe & Yorum"
-      ],
-      "haber_kategorisi": "İklim ve Afet",
-      "tarama_tarihi": "2026-08-04T13:44:40.903230+00:00"
     }
   ],
   "uluslararasi": [
+    {
+      "id": "e23bbb44614e",
+      "baslik": "Human-made noise changes 80% of species studied, analysis finds",
+      "ozet": "Traffic, jets, ship propellers and construction now reach almost every corner of the planet. A new global analysis shows this noise is changing how wild animals grow, behave and survive, with effects that spread from individual animals through entire populations and food webs. In a study published i",
+      "url": "https://news.mongabay.com/2026/12/human-made-noise-changes-80-of-species-studied-analysis-finds/",
+      "tarih": "2026-12-24T14:41:40+03:00",
+      "kaynak": "Mongabay",
+      "kategori": "Uluslararası Haber",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "uluslararasi",
+      "dil": "en",
+      "eylem": null,
+      "etiketler": [
+        "Uluslararası"
+      ],
+      "haber_kategorisi": "Maden ve Enerji",
+      "tarama_tarihi": "2026-12-24T12:55:31.894749+00:00"
+    },
+    {
+      "id": "13da2f0f9b77",
+      "baslik": "Charity plans to restore Devon rainforest ‘where wildlife doesn’t just survive but thrives’",
+      "ozet": "Devon Wildlife Trust given first option to buy 50-hectare Muxworthy site in Exmoor national park, where it proposes to plant 39,000 trees A wooded ravine in Exmoor national park could become a temperate rainforest under plans to plant 39,000 native trees and restore one of the rarest and most biodiv",
+      "url": "https://www.theguardian.com/environment/2026/dec/24/devon-plans-for-39000-trees-to-restore-rainforest",
+      "tarih": "2026-12-24T14:00:04+03:00",
+      "kaynak": "The Guardian",
+      "kategori": "Uluslararası Haber",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "uluslararasi",
+      "dil": "en",
+      "eylem": null,
+      "etiketler": [
+        "Uluslararası"
+      ],
+      "haber_kategorisi": "",
+      "tarama_tarihi": "2026-12-24T12:55:31.898077+00:00"
+    },
+    {
+      "id": "9dfd36421787",
+      "baslik": "Hurricanes in Hawai‘i Trigger First Payouts From Novel Coral Reef Insurance",
+      "ozet": "Five days after Hurricane Lala unleashed torrential rains and fierce winds across Hawai‘i in August, triggering catastrophic flooding and mass power outages across the state, Julia Rose snorkeled offshore Hawai‘i Island to assess a more hidden trail of destruction.  Underwater, she was overwhelmed b",
+      "url": "https://insideclimatenews.org/news/24122026/hawaii-hurricanes-coral-reef-insurance-payouts/",
+      "tarih": "2026-12-24T13:00:00+03:00",
+      "kaynak": "Inside Climate News",
+      "kategori": "Uluslararası İklim Haberi",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "uluslararasi",
+      "dil": "en",
+      "eylem": null,
+      "etiketler": [
+        "Uluslararası"
+      ],
+      "haber_kategorisi": "İklim ve Afet",
+      "tarama_tarihi": "2026-12-24T12:55:31.895386+00:00"
+    },
+    {
+      "id": "a07ed45ca23e",
+      "baslik": "In North Carolina, Millions in Future Environmental Grants Could Be Redirected to Public Schools",
+      "ozet": "A protracted legal dispute over who can receive funding from a historic agreement between the state of North Carolina and Smithfield Foods has tentatively been resolved, releasing more than $11 million in grant money for environmental projects.  Originally negotiated in 2000, the Smithfield Agreemen",
+      "url": "https://insideclimatenews.org/news/24122026/north-carolina-smithfield-agreement-settlement/",
+      "tarih": "2026-12-24T12:55:00+03:00",
+      "kaynak": "Inside Climate News",
+      "kategori": "Uluslararası İklim Haberi",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "uluslararasi",
+      "dil": "en",
+      "eylem": null,
+      "etiketler": [
+        "Uluslararası"
+      ],
+      "haber_kategorisi": "İklim ve Afet",
+      "tarama_tarihi": "2026-12-24T12:55:31.895413+00:00"
+    },
+    {
+      "id": "4770b0481d41",
+      "baslik": "These two traits spark demand for Australian reptiles in global pet trade, researchers find",
+      "ozet": "Reptiles are the second-most popular animals in the global pet trade, and Australia’s native species are in demand. In 2022, more than 100 of the country’s illegally exported reptiles were listed by CITES, the international treaty that regulates commercial trade in plants and animals to safeguard th",
+      "url": "https://news.mongabay.com/2026/12/these-two-traits-spark-demand-for-australian-reptiles-in-global-pet-trade-researchers-find/",
+      "tarih": "2026-12-24T08:44:08+03:00",
+      "kaynak": "Mongabay",
+      "kategori": "Uluslararası Haber",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "uluslararasi",
+      "dil": "en",
+      "eylem": null,
+      "etiketler": [
+        "Uluslararası"
+      ],
+      "haber_kategorisi": "",
+      "tarama_tarihi": "2026-12-24T12:55:31.894800+00:00"
+    },
     {
       "id": "0e7576f4b1b2",
       "baslik": "Getting up close and personal with Tasmania’s tallest trees",
@@ -88621,99 +88823,29 @@
       ],
       "haber_kategorisi": "İklim ve Afet",
       "tarama_tarihi": "2026-10-27T02:45:46.540346+00:00"
-    },
-    {
-      "id": "af70c770899a",
-      "baslik": "Organized crime is growing along highway in a pristine section of the Amazon: Study",
-      "ozet": "Criminal organizations linked to illegal logging, illegal gold mining, land grabbing and cattle ranching now dominate large sections of land around the BR-319 highway in one of the Brazilian Amazon’s largest stretches of forest, according to a new study. The finding comes as Brazil is moving forward",
-      "url": "https://news.mongabay.com/short-article/2026/10/organized-crime-is-growing-along-highway-in-a-pristine-section-of-the-amazon-study/",
-      "tarih": "2026-10-27T00:26:42+03:00",
-      "kaynak": "Mongabay",
-      "kategori": "Uluslararası Haber",
-      "kaynak_turu": "rss",
-      "icerik_tipi": "uluslararasi",
-      "dil": "en",
-      "eylem": null,
-      "etiketler": [
-        "Uluslararası"
-      ],
-      "haber_kategorisi": "Maden ve Enerji",
-      "tarama_tarihi": "2026-10-26T22:02:31.214349+00:00"
-    },
-    {
-      "id": "b0f57bfc28ef",
-      "baslik": "Canadian-backed potash mine in Brazil has dried up sacred Amazon springs, say residents",
-      "ozet": "The construction of an access road for a potash mining project in Autazes, in Brazil’s Amazonas state, has caused at least two sacred springs to dry up, according to the Indigenous Mura people. It is the latest in a series of controversies spanning a decade that has plagued the Potássio Autazes proj",
-      "url": "https://news.mongabay.com/2026/10/canadian-backed-potash-mine-in-brazil-has-dried-up-sacred-amazon-springs-say-residents/",
-      "tarih": "2026-10-26T23:28:16+03:00",
-      "kaynak": "Mongabay",
-      "kategori": "Uluslararası Haber",
-      "kaynak_turu": "rss",
-      "icerik_tipi": "uluslararasi",
-      "dil": "en",
-      "eylem": null,
-      "etiketler": [
-        "Uluslararası"
-      ],
-      "haber_kategorisi": "",
-      "tarama_tarihi": "2026-10-26T22:02:31.214370+00:00"
-    },
-    {
-      "id": "56e6e3d7c42a",
-      "baslik": "A rare victory for multilateralism in the fight against environmental crime (commentary)",
-      "ozet": "Multilateralism has had a miserable few years. International institutions are under strain,  geopolitical rivalries are intensifying and governments struggle to agree on even the most elementary rules. Governments struggle to agree on even elementary rules. Yet last week in Vienna, there was an unex",
-      "url": "https://news.mongabay.com/2026/10/a-rare-victory-for-multilateralism-in-the-fight-against-environmental-crime-commentary/",
-      "tarih": "2026-10-26T23:20:26+03:00",
-      "kaynak": "Mongabay",
-      "kategori": "Uluslararası Haber",
-      "kaynak_turu": "rss",
-      "icerik_tipi": "uluslararasi",
-      "dil": "en",
-      "eylem": null,
-      "etiketler": [
-        "Uluslararası"
-      ],
-      "haber_kategorisi": "",
-      "tarama_tarihi": "2026-10-26T22:02:31.214388+00:00"
-    },
-    {
-      "id": "7588aef8f898",
-      "baslik": "‘Defeat for denialism’: Lula beats far right Bolsonaro in Brazilian presidential election",
-      "ozet": "Incumbent Brazilian President Luiz Inácio Lula da Silva was reelected on Oct. 25 in a surprise defeat of his far-right rival who had promised to remove “environmental obstacles” in the Amazon rainforest. Lula won 51.8% of valid votes. Flávio Bolsonaro, eldest son of former President Jair Bolsonaro, ",
-      "url": "https://news.mongabay.com/short-article/2026/10/defeat-for-denialism-lula-beats-far-right-bolsonaro-in-brazilian-presidential-election/",
-      "tarih": "2026-10-26T22:32:50+03:00",
-      "kaynak": "Mongabay",
-      "kategori": "Uluslararası Haber",
-      "kaynak_turu": "rss",
-      "icerik_tipi": "uluslararasi",
-      "dil": "en",
-      "eylem": null,
-      "etiketler": [
-        "Uluslararası"
-      ],
-      "haber_kategorisi": "",
-      "tarama_tarihi": "2026-10-26T22:02:31.214409+00:00"
-    },
-    {
-      "id": "6e23b633e129",
-      "baslik": "Fungi now have a global conservation strategy",
-      "ozet": "YEREVAN, Armenia — Like the dark spaces they often prefer, mushrooms, yeasts, and some 160,000 known species of fungi rest in the background of conservation efforts. But their crucial role as ecosystem engineers makes protecting them vital, said Greg Mueller, chief scientist emeritus at the Chicago ",
-      "url": "https://news.mongabay.com/short-article/2026/10/fungi-now-have-a-global-conservation-strategy/",
-      "tarih": "2026-10-26T21:32:09+03:00",
-      "kaynak": "Mongabay",
-      "kategori": "Uluslararası Haber",
-      "kaynak_turu": "rss",
-      "icerik_tipi": "uluslararasi",
-      "dil": "en",
-      "eylem": null,
-      "etiketler": [
-        "Uluslararası"
-      ],
-      "haber_kategorisi": "",
-      "tarama_tarihi": "2026-10-26T22:02:31.214425+00:00"
     }
   ],
   "ekosistem": [
+    {
+      "id": "d382d82a738f",
+      "baslik": "Türkiye'den sonra Gürcistan'da tartışma yaratan yasa: On binler sokak köpekleri için yürüdü - Odatv",
+      "ozet": "Türkiye'den sonra Gürcistan'da tartışma yaratan yasa: On binler sokak köpekleri için yürüdü Odatv",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNb2lROEsxRFJCMU1XbnIzVU1fa1ozSGttR1VxNURpQ0JxYTdmZW9kRnYybWlNbUlLb0dLOXpkZkNKb3ByWm01TWZQUjQ2ZHoxNkF6TnEzenhIVVdTbHdENm9BTFJTOGlpajBoQ04zbHVtMXltS2NyOF9vZ19OSkM5cEc3UlBEWWlVQkRuaHpZSGJVbU1LN2tpdWR5Rm1NOThpYWRwMkJncmhrXzVfdHpCeko4cWZVTFFkR2tWaUY0UQ?oc=5",
+      "tarih": "2026-12-21T13:00:57+03:00",
+      "kaynak": "Google News",
+      "kategori": "Hayvan Hakları",
+      "kaynak_turu": "rss",
+      "icerik_tipi": "kose",
+      "dil": "tr",
+      "eylem": null,
+      "etiketler": [
+        "Hayvan Hakları & Refahı",
+        "Köşe & Yorum"
+      ],
+      "bolum": "hayvan-haklari",
+      "haber_kategorisi": "Yaban Hayatı",
+      "tarama_tarihi": "2026-12-24T12:55:31.902702+00:00"
+    },
     {
       "id": "0d59199246e2",
       "baslik": "Achievements, Failures, the Politics of Climate Finance and the Struggle for Climate Justice - International Viewpoint",
@@ -107360,25 +107492,6 @@
       "bolum": "yaban",
       "haber_kategorisi": "Yaban Hayatı",
       "tarama_tarihi": "2026-07-15T13:42:51.786568+00:00"
-    },
-    {
-      "id": "dd2a30717d33",
-      "baslik": "Yaban hayatı fotokapanlarda - DHA | Demirören Haber Ajansı",
-      "ozet": "Yaban hayatı fotokapanlarda DHA | Demirören Haber Ajansı",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE91TnZiMWtycS1nZGRTWkJBTTNwMG1aU01FSlU2RVB3bjRDZ0oyaFdUQUE2U0UzSUVCWFF0Sm1ZbkhyaWc3a1J5TnNTUFJrTDZ2dHFkRTNHTE9TcTlxd3lJZUlEQ0tDOHFHbUg0T2RhaFRsNkgtSTNPVtIBfkFVX3lxTE1jcDlMdElQQktoNjg5SGt4MjY1Z05JdEFrU1N2NXk4QmVtSTBPdDcxdWRLS0ZrY2dJUXRHWVkzRlBadWxfOEI2R0NfWkIwTU9fSnVaaHIyNzJEZnp5aFd1eTFfOXdpeVdFNWlvVURuMURidFRYdjZRajBYTlhXdw?oc=5",
-      "tarih": "2023-01-20T11:00:00+03:00",
-      "kaynak": "Google News",
-      "kategori": "Yaban Hayatı",
-      "kaynak_turu": "rss",
-      "icerik_tipi": "haber",
-      "dil": "tr",
-      "eylem": null,
-      "etiketler": [
-        "Yaban Hayatı İzleme"
-      ],
-      "bolum": "yaban",
-      "haber_kategorisi": "Yaban Hayatı",
-      "tarama_tarihi": "2026-07-13T09:26:35.341422+00:00"
     }
   ]
 }
